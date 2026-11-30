@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "top10": [
     {
       "brand": "Intel",
@@ -18,16 +18,16 @@
     {
       "brand": "Intel",
       "model": "Core Ultra 5 225F",
-      "score": 30927.0,
+      "score": 30923.0,
       "price": 129.99,
-      "value": 237.91830140780058
+      "value": 237.88752980998538
     },
     {
       "brand": "Intel",
       "model": "Core Ultra 5 250K Plus",
-      "score": 51546.0,
+      "score": 51557.0,
       "price": 218.0,
-      "value": 236.44954128440367
+      "value": 236.5
     },
     {
       "brand": "Intel",
@@ -39,23 +39,23 @@
     {
       "brand": "Intel",
       "model": "Core Ultra 5 225",
-      "score": 30369.0,
+      "score": 30366.0,
       "price": 164.99,
-      "value": 184.0657009515728
+      "value": 184.04751803139584
     },
     {
       "brand": "Intel",
       "model": "Core Ultra 7 265F",
-      "score": 49579.0,
+      "score": 49577.0,
       "price": 295.81,
-      "value": 167.60420540211624
+      "value": 167.59744430546635
     },
     {
       "brand": "Intel",
       "model": "Core Ultra 7 265",
-      "score": 48283.0,
+      "score": 48282.0,
       "price": 334.0,
-      "value": 144.55988023952096
+      "value": 144.5568862275449
     },
     {
       "brand": "Intel",
@@ -67,25 +67,25 @@
     {
       "brand": "AMD",
       "model": "Ryzen 5 5600XT",
-      "score": 22261.0,
+      "score": 22260.0,
       "price": 164.9,
-      "value": 134.99696785930865
+      "value": 134.99090357792602
     }
   ],
   "brands": [
     {
       "brand": "AMD",
       "count": 10,
-      "score": 39608.6,
-      "price": 384.646,
-      "value": 105.79926635523539
+      "score": 39609.8,
+      "price": 384.645,
+      "value": 105.801449063985
     },
     {
       "brand": "Intel",
       "count": 17,
-      "score": 37738.94117647059,
+      "score": 37739.529411764706,
       "price": 259.7852941176471,
-      "value": 158.8019175304848
+      "value": 158.802332772664
     }
   ],
   "frontier": [
@@ -95,7 +95,7 @@
     },
     {
       "price": 129.99,
-      "score": 30927.0
+      "score": 30923.0
     },
     {
       "price": 159.0,
@@ -107,7 +107,7 @@
     },
     {
       "price": 218.0,
-      "score": 51546.0
+      "score": 51557.0
     },
     {
       "price": 232.7,
@@ -119,19 +119,19 @@
     },
     {
       "price": 799.0,
-      "score": 72139.0
+      "score": 72145.0
     }
   ],
   "var": {
-    "AMD": 1839049.8442465868,
-    "Intel": 10630932.34190076
+    "AMD": 1838637.7500418918,
+    "Intel": 10629913.020507932
   },
   "var_method": "closed-positive-frontier-v2",
   "brand_frontiers": {
     "AMD": [
       {
         "price": 164.9,
-        "score": 22261.0
+        "score": 22260.0
       },
       {
         "price": 206.99,
@@ -142,16 +142,16 @@
         "score": 29257.0
       },
       {
-        "price": 314.92,
+        "price": 314.91,
         "score": 32775.0
       },
       {
         "price": 454.0,
-        "score": 41324.0
+        "score": 41327.0
       },
       {
         "price": 526.0,
-        "score": 56033.0
+        "score": 56035.0
       },
       {
         "price": 583.55,
@@ -159,7 +159,7 @@
       },
       {
         "price": 799.0,
-        "score": 72139.0
+        "score": 72145.0
       }
     ],
     "Intel": [
@@ -169,7 +169,7 @@
       },
       {
         "price": 129.99,
-        "score": 30927.0
+        "score": 30923.0
       },
       {
         "price": 159.0,
@@ -181,7 +181,7 @@
       },
       {
         "price": 218.0,
-        "score": 51546.0
+        "score": 51557.0
       },
       {
         "price": 232.7,
@@ -190,19 +190,19 @@
     ]
   },
   "frontier_extensions": {
-    "AMD": 799.5303146908966,
-    "Intel": 746.4873204392683
+    "AMD": 799.5408482079415,
+    "Intel": 746.4170082198518
   },
   "regression": {
-    "slope": 68.30308226592581,
-    "intercept": 17528.615141566137
+    "slope": 68.31207986496487,
+    "intercept": 17526.701721917343
   },
   "snapshot": {
-    "path": "data/snapshots/2026/11/29/2026-11-29T15-13-54Z.json",
-    "sha256": "5cb61a3ceb0c389669b0765ef2c044d384bab1217131ec40e8e0c788027e36ed"
+    "path": "data/snapshots/2026/11/30/2026-11-30T18-35-48Z.json",
+    "sha256": "37f8ef6fc41067d03c47d71697fdcdbec3d8d58e9206c2f530027e565722140f"
   },
   "analysis": {
-    "captured_at": "2026-11-29T15:13:54.776436Z",
+    "captured_at": "2026-11-30T18:35:48.384542Z",
     "metric": "closed-positive-frontier-v2",
     "var_brands": [
       "AMD",
@@ -2076,6 +2076,12 @@
       "date": "2026-11-29",
       "amd_var": 1839049.8442465868,
       "intel_var": 10630932.34190076,
+      "method": "closed-positive-frontier-v2"
+    },
+    {
+      "date": "2026-11-30",
+      "amd_var": 1838637.7500418918,
+      "intel_var": 10629913.020507932,
       "method": "closed-positive-frontier-v2"
     }
   ]
