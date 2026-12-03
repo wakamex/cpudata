@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "top10": [
     {
       "brand": "Intel",
@@ -198,11 +198,11 @@
     "intercept": 16727.63222184376
   },
   "snapshot": {
-    "path": "data/snapshots/2026/12/02/2026-12-02T01-28-39Z.json",
-    "sha256": "b7e83d78febbda2e8a620a8198ff564f5931accf0bd27a56cdcd96430b2a7e9e"
+    "path": "data/snapshots/2026/12/03/2026-12-03T06-27-53Z.json",
+    "sha256": "936924894455c05444a6fa56dc5efdf7705cbc39182e964f0567748057dc9ca3"
   },
   "analysis": {
-    "captured_at": "2026-12-02T01:28:39.856440Z",
+    "captured_at": "2026-12-03T06:27:53.390447Z",
     "metric": "closed-positive-frontier-v2",
     "var_brands": [
       "AMD",
@@ -2086,6 +2086,12 @@
     },
     {
       "date": "2026-12-02",
+      "amd_var": 1798689.2460788875,
+      "intel_var": 10422600.152411211,
+      "method": "closed-positive-frontier-v2"
+    },
+    {
+      "date": "2026-12-03",
       "amd_var": 1798689.2460788875,
       "intel_var": 10422600.152411211,
       "method": "closed-positive-frontier-v2"
