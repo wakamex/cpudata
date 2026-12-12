@@ -1870,5 +1870,11 @@
     "amd_var": 2010725.2609661834,
     "intel_var": 10591108.289691025,
     "method": "closed-positive-frontier-v2"
+  },
+  {
+    "date": "2026-12-12",
+    "amd_var": 2032062.5041291665,
+    "intel_var": 10658058.431712924,
+    "method": "closed-positive-frontier-v2"
   }
 ]
