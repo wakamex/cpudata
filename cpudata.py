@@ -14,7 +14,7 @@ from datetime import datetime, timezone
 import json
 
 from snapshots import build_snapshot, parse_price_usd_cents, write_snapshot
-from var_metric import VAR_METHOD, calc_auc_above_regression, terminal_crossing
+from var_metric import EXCLUDED_FAMILIES, MAX_PRICE_USD, VAR_METHOD, calc_auc_above_regression, mainstream, terminal_crossing
 
 pd.options.display.float_format = '{:,.0f}'.format
 
@@ -92,30 +92,9 @@ cpu = pd.DataFrame([{
     "brand": row["brand"],
     "model": row["model"],
     "score": row["score"],
-    "price": row["price_usd_cents"] / 100 if row["price_usd_cents"] is not None else np.nan,
-} for row in observations])
-cpu = cpu.dropna(subset=['price', 'score'])
+    "price": row["price_usd_cents"] / 100,
+} for row in mainstream(observations)])
 cpu["value"] = cpu.score / cpu.price
-priced_cpu_count = len(cpu)
-
-# %% based on a histogram of price, remove the outliers
-nbins = 20
-hist_values, bins = np.histogram(cpu["price"], bins=nbins)
-i = np.argmin(hist_values)
-price_histogram_edges = [float(edge) for edge in bins]
-price_cutoff_usd = float(bins[i])
-print(f"first empty bin {price_cutoff_usd:,.0f}-{bins[i+1]:,.0f}")
-print(f"keeping values below {price_cutoff_usd:,.0f}")
-plt.hist(cpu["price"], bins=nbins)
-plt.savefig(OUTPUT_DIR / "price_histogram.png", dpi=150, bbox_inches='tight')
-plt.close()
-
-# %%
-# Remove outliers based on the index i
-cpu = cpu.where(cpu["price"] <= price_cutoff_usd)
-# remove NaN values
-cpu = cpu.dropna(subset=['price', 'score'])
-print(f"new price range is {cpu['price'].min():,.0f}-{cpu['price'].max():,.0f}")
 
 # %%
 def prettyplot(df):
@@ -398,9 +377,6 @@ for brand, row in cpug.iterrows():
 
 html += """    </table>
 
-    <h2>Price Distribution</h2>
-    <img src="price_histogram.png" alt="Price Histogram">
-
     <h2>Price vs Performance</h2>
     <p>CPUs clustered by price/performance. The white line shows the efficient frontier — Pareto-optimal CPUs where you can't get better performance without paying more.</p>
     <img src="clusters.png" alt="CPU Clusters">
@@ -434,10 +410,8 @@ data = {
         "metric": VAR_METHOD,
         "var_brands": ["AMD", "Intel"],
         "regression_brands": sorted(cpu["brand"].unique().tolist()),
-        "priced_cpu_count": priced_cpu_count,
-        "price_histogram_bins": nbins,
-        "price_histogram_edges_usd": price_histogram_edges,
-        "price_cutoff_usd": price_cutoff_usd,
+        "excluded_families": EXCLUDED_FAMILIES,
+        "max_price_usd": MAX_PRICE_USD,
         "regression_pruning_stop_count": 50,
         "regression_pruning_iterations": iteration,
         "regression_input_count": len(cpu),

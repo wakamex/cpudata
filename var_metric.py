@@ -1,4 +1,26 @@
-VAR_METHOD = "closed-positive-frontier-v2"
+VAR_METHOD = "mainstream-frontier-v3"
+
+# PassMark's desktop list also carries workstation (HEDT) and server chips, whose buyers pay for memory channels and
+# PCIe lanes that the score does not measure. One of them flattens the market line enough to change every result.
+EXCLUDED_FAMILIES = ("Threadripper", "EPYC", "Xeon")
+# No mainstream chip has come near this price, so one above it is probably a workstation family missing above.
+MAX_PRICE_USD = 1500
+
+
+def mainstream(observations):
+    """Return the priced observations of mainstream desktop chips."""
+    chips = [
+        row for row in observations
+        if row["price_usd_cents"] is not None
+        and not any(family in row["model"] for family in EXCLUDED_FAMILIES)
+    ]
+    too_dear = [row["name"] for row in chips if row["price_usd_cents"] > MAX_PRICE_USD * 100]
+    if too_dear:
+        raise ValueError(
+            f"Priced above ${MAX_PRICE_USD:,}: {', '.join(too_dear)}. "
+            "Add its family to EXCLUDED_FAMILIES, or raise MAX_PRICE_USD if it is a mainstream chip."
+        )
+    return chips
 
 
 def terminal_crossing(last_price, last_score, slope, intercept):
