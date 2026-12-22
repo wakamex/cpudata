@@ -4,70 +4,70 @@
     {
       "brand": "Intel",
       "model": "Core Ultra 5 250KF Plus",
-      "score": 51010.0,
+      "score": 51010,
       "price": 148.0,
       "value": 344.6621621621622
     },
     {
       "brand": "Intel",
       "model": "Core Ultra 5 250K Plus",
-      "score": 51612.0,
+      "score": 51612,
       "price": 202.99,
       "value": 254.2588304842603
     },
     {
       "brand": "Intel",
       "model": "Core Ultra 5 225F",
-      "score": 30937.0,
+      "score": 30937,
       "price": 129.99,
       "value": 237.99523040233862
     },
     {
       "brand": "Intel",
       "model": "Core Ultra 7 270K Plus",
-      "score": 68480.0,
+      "score": 68480,
       "price": 289.0,
       "value": 236.95501730103805
     },
     {
       "brand": "Intel",
       "model": "Core Ultra 5 230F",
-      "score": 32145.0,
+      "score": 32145,
       "price": 159.0,
       "value": 202.16981132075472
     },
     {
       "brand": "Intel",
       "model": "Core Ultra 5 225",
-      "score": 30413.0,
+      "score": 30413,
       "price": 159.99,
       "value": 190.0931308206763
     },
     {
       "brand": "Intel",
       "model": "Core Ultra 7 265F",
-      "score": 49615.0,
+      "score": 49615,
       "price": 327.6,
       "value": 151.44993894993894
     },
     {
       "brand": "Intel",
       "model": "Core Ultra 5 235A",
-      "score": 38392.0,
+      "score": 38392,
       "price": 269.0,
       "value": 142.72118959107806
     },
     {
       "brand": "Intel",
       "model": "Core Ultra 7 265",
-      "score": 48295.0,
+      "score": 48295,
       "price": 369.99,
       "value": 130.53055487986163
     },
     {
       "brand": "AMD",
       "model": "Ryzen 5 7500",
-      "score": 26882.0,
+      "score": 26882,
       "price": 206.99,
       "value": 129.87100826126866
     }
@@ -91,89 +91,89 @@
   "frontier": [
     {
       "price": 82.0,
-      "score": 5627.0
+      "score": 5627
     },
     {
       "price": 129.99,
-      "score": 30937.0
+      "score": 30937
     },
     {
       "price": 148.0,
-      "score": 51010.0
+      "score": 51010
     },
     {
       "price": 202.99,
-      "score": 51612.0
+      "score": 51612
     },
     {
       "price": 289.0,
-      "score": 68480.0
+      "score": 68480
     },
     {
       "price": 579.0,
-      "score": 70129.0
+      "score": 70129
     },
     {
       "price": 798.95,
-      "score": 72276.0
+      "score": 72276
     }
   ],
   "var": {
     "AMD": 2002605.9878220898,
     "Intel": 10552362.146299914
   },
-  "var_method": "closed-positive-frontier-v2",
+  "var_method": "mainstream-frontier-v3",
   "brand_frontiers": {
     "AMD": [
       {
         "price": 206.99,
-        "score": 26882.0
+        "score": 26882
       },
       {
         "price": 272.62,
-        "score": 29242.0
+        "score": 29242
       },
       {
         "price": 314.0,
-        "score": 32797.0
+        "score": 32797
       },
       {
         "price": 409.99,
-        "score": 41339.0
+        "score": 41339
       },
       {
         "price": 499.99,
-        "score": 56030.0
+        "score": 56030
       },
       {
         "price": 579.0,
-        "score": 70129.0
+        "score": 70129
       },
       {
         "price": 798.95,
-        "score": 72276.0
+        "score": 72276
       }
     ],
     "Intel": [
       {
         "price": 82.0,
-        "score": 5627.0
+        "score": 5627
       },
       {
         "price": 129.99,
-        "score": 30937.0
+        "score": 30937
       },
       {
         "price": 148.0,
-        "score": 51010.0
+        "score": 51010
       },
       {
         "price": 202.99,
-        "score": 51612.0
+        "score": 51612
       },
       {
         "price": 289.0,
-        "score": 68480.0
+        "score": 68480
       }
     ]
   },
@@ -186,12 +186,12 @@
     "intercept": 17321.92603802752
   },
   "snapshot": {
-    "path": "data/snapshots/2026/12/22/2026-12-22T13-38-00Z.json",
-    "sha256": "47327abede5e3e386bfe50a95b5a66e4302f279e98beb5748347043ba57cc322"
+    "path": "data/snapshots/2026/12/22/2026-12-22T16-33-49Z.json",
+    "sha256": "656c0a1787c702a7cf24369213e35a96c5c18461d8404823cebee9b1b03c9ad7"
   },
   "analysis": {
-    "captured_at": "2026-12-22T13:38:00.709842Z",
-    "metric": "closed-positive-frontier-v2",
+    "captured_at": "2026-12-22T16:33:49.220751Z",
+    "metric": "mainstream-frontier-v3",
     "var_brands": [
       "AMD",
       "Intel"
@@ -200,32 +200,12 @@
       "AMD",
       "Intel"
     ],
-    "priced_cpu_count": 32,
-    "price_histogram_bins": 20,
-    "price_histogram_edges_usd": [
-      82.0,
-      461.4,
-      840.8,
-      1220.1999999999998,
-      1599.6,
-      1979.0,
-      2358.3999999999996,
-      2737.7999999999997,
-      3117.2,
-      3496.6,
-      3876.0,
-      4255.4,
-      4634.799999999999,
-      5014.2,
-      5393.599999999999,
-      5773.0,
-      6152.4,
-      6531.799999999999,
-      6911.2,
-      7290.599999999999,
-      7670.0
+    "excluded_families": [
+      "Threadripper",
+      "EPYC",
+      "Xeon"
     ],
-    "price_cutoff_usd": 840.8,
+    "max_price_usd": 1500,
     "regression_pruning_stop_count": 50,
     "regression_pruning_iterations": 0,
     "regression_input_count": 26,
@@ -1293,903 +1273,903 @@
     },
     {
       "date": "2026-07-24",
-      "amd_var": 8146746.618519567,
-      "intel_var": 11998043.031817406,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 3079742.3667961922,
+      "intel_var": 8217566.86089606,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-07-25",
-      "amd_var": 8314615.238741792,
-      "intel_var": 12190453.991369903,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 3160545.1908622985,
+      "intel_var": 8277570.805615233,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-07-26",
-      "amd_var": 8314615.238741792,
-      "intel_var": 12190453.991369903,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 3160545.1908622985,
+      "intel_var": 8277570.805615233,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-07-27",
-      "amd_var": 8237202.739672529,
-      "intel_var": 12120522.420395859,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 2989300.545608573,
+      "intel_var": 8117908.154185506,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-07-28",
-      "amd_var": 8246543.833342745,
-      "intel_var": 12157412.54613811,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 3000986.68972528,
+      "intel_var": 8159895.008309944,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-07-29",
-      "amd_var": 8246543.833342745,
-      "intel_var": 12157412.54613811,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 3000986.68972528,
+      "intel_var": 8159895.008309944,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-07-30",
-      "amd_var": 8246543.833342745,
-      "intel_var": 12157412.54613811,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 3000986.68972528,
+      "intel_var": 8159895.008309944,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-07-31",
-      "amd_var": 7602625.489908464,
-      "intel_var": 12385920.326213349,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 3155939.70202531,
+      "intel_var": 8298165.724637421,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-08-01",
-      "amd_var": 8776553.703115543,
-      "intel_var": 12374723.9907593,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 3213592.909078694,
+      "intel_var": 8153137.941981858,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-08-02",
-      "amd_var": 7604794.591894693,
-      "intel_var": 12389486.754682306,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 3131014.5340772728,
+      "intel_var": 8298019.950505026,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-08-03",
-      "amd_var": 8044158.4307072535,
-      "intel_var": 12388839.702439964,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 2521839.7528066887,
+      "intel_var": 8186555.47384933,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-08-04",
-      "amd_var": 8045271.6619626125,
-      "intel_var": 12343429.123240966,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 2536234.095131954,
+      "intel_var": 8140851.516837573,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-08-05",
-      "amd_var": 7120010.093306588,
-      "intel_var": 12391528.417560395,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 2019593.6054058836,
+      "intel_var": 8277342.725848686,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-08-06",
-      "amd_var": 7103808.146021331,
-      "intel_var": 12387119.431258231,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 2009022.6228391996,
+      "intel_var": 8269099.6671163365,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-08-07",
-      "amd_var": 7266476.217614065,
-      "intel_var": 12378363.195834136,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 2067017.5255115498,
+      "intel_var": 8177254.354960831,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-08-08",
-      "amd_var": 7290878.8225979395,
-      "intel_var": 12399666.60678085,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 2077567.5319226873,
+      "intel_var": 8192936.914299015,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-08-09",
-      "amd_var": 7201266.009160521,
-      "intel_var": 12253373.533809708,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 1892659.19512113,
+      "intel_var": 7941350.581466585,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-08-10",
-      "amd_var": 7206083.654945049,
-      "intel_var": 12249930.995253326,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 1892622.4174059255,
+      "intel_var": 7990598.353542176,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-08-11",
-      "amd_var": 7204374.432696644,
-      "intel_var": 14687730.19719107,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 2075556.7303947348,
+      "intel_var": 10714756.00908063,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-08-12",
-      "amd_var": 7123336.7863662075,
-      "intel_var": 14504196.228826351,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 2039859.1286533966,
+      "intel_var": 10484514.224416204,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-08-13",
-      "amd_var": 7123336.7863662075,
-      "intel_var": 14504196.228826351,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 2039859.1286533966,
+      "intel_var": 10484514.224416204,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-08-14",
-      "amd_var": 7244396.412036252,
-      "intel_var": 13176039.351512806,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 2201815.3771784734,
+      "intel_var": 8983972.225923017,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-08-15",
-      "amd_var": 7138992.689791313,
-      "intel_var": 13304363.65757136,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 2094747.1623855685,
+      "intel_var": 9108487.185952816,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-08-16",
-      "amd_var": 1787880.6925970588,
-      "intel_var": 9355638.226391843,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 1787880.6925970637,
+      "intel_var": 9355638.226391848,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-08-17",
-      "amd_var": 1787880.6925970588,
-      "intel_var": 9355638.226391843,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 1787880.6925970637,
+      "intel_var": 9355638.226391848,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-08-18",
-      "amd_var": 7164718.645387666,
-      "intel_var": 13209771.19101211,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 1839874.410957882,
+      "intel_var": 8733234.353507407,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-08-19",
-      "amd_var": 7337495.090476394,
-      "intel_var": 14145635.309261365,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 1987808.5153936886,
+      "intel_var": 9669978.530410558,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-08-20",
-      "amd_var": 7123958.746404121,
-      "intel_var": 13254955.91478501,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 1828437.323967761,
+      "intel_var": 8816506.102941517,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-08-21",
-      "amd_var": 7351674.740256125,
-      "intel_var": 14170228.852632461,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 1991445.7266995488,
+      "intel_var": 9694907.88902786,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-08-22",
-      "amd_var": 7249611.307890482,
-      "intel_var": 14018517.734739907,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 1723403.5514575548,
+      "intel_var": 9371734.815959169,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-08-23",
-      "amd_var": 7214077.985009002,
-      "intel_var": 13860401.139051218,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 1696459.819980139,
+      "intel_var": 9263292.861740105,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-08-24",
-      "amd_var": 7214077.985009002,
-      "intel_var": 13860401.139051218,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 1696459.819980139,
+      "intel_var": 9263292.861740105,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-08-25",
-      "amd_var": 7142563.400614511,
-      "intel_var": 13291189.25457631,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 1725305.7370182402,
+      "intel_var": 8783051.204623662,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-08-26",
-      "amd_var": 7302397.800988168,
-      "intel_var": 14002892.681028586,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 1847294.471896535,
+      "intel_var": 9463641.479368256,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-08-27",
-      "amd_var": 7151359.919452,
-      "intel_var": 13421330.431233793,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 1917063.725900722,
+      "intel_var": 9123661.005636338,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-08-28",
-      "amd_var": 6824364.221450983,
-      "intel_var": 13302696.64514711,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 1666786.2193910459,
+      "intel_var": 9074836.042018484,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-08-29",
-      "amd_var": 6824364.221450983,
-      "intel_var": 13302696.64514711,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 1666786.2193910459,
+      "intel_var": 9074836.042018484,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-08-30",
-      "amd_var": 6824364.221450983,
-      "intel_var": 13302696.64514711,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 1666786.2193910459,
+      "intel_var": 9074836.042018484,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-08-31",
-      "amd_var": 6283351.348705104,
-      "intel_var": 13313393.885629745,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 1340946.4591899987,
+      "intel_var": 9139512.639106436,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-09-01",
-      "amd_var": 6283351.348705104,
-      "intel_var": 13313393.885629745,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 1340946.4591899987,
+      "intel_var": 9139512.639106436,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-09-02",
-      "amd_var": 5976394.215008025,
-      "intel_var": 13291815.486113628,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 1083326.69593688,
+      "intel_var": 9154412.02389533,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-09-03",
-      "amd_var": 5980197.34172174,
-      "intel_var": 13341553.282365255,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 1100547.2079740663,
+      "intel_var": 9200911.298422724,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-09-04",
-      "amd_var": 6050092.020932816,
-      "intel_var": 13540163.158309298,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 1154253.1703579826,
+      "intel_var": 9384680.34637774,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-09-05",
-      "amd_var": 6148403.485307012,
-      "intel_var": 13643280.465229632,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 1194003.3718703887,
+      "intel_var": 9453194.594378546,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-09-06",
-      "amd_var": 6148403.485307012,
-      "intel_var": 13643280.465229632,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 1194003.3718703887,
+      "intel_var": 9453194.594378546,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-09-07",
-      "amd_var": 6148403.485307012,
-      "intel_var": 13643280.465229632,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 1194003.3718703887,
+      "intel_var": 9453194.594378546,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-09-08",
-      "amd_var": 6148403.485307012,
-      "intel_var": 13643280.465229632,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 1194003.3718703887,
+      "intel_var": 9453194.594378546,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-09-09",
-      "amd_var": 6158251.947366051,
-      "intel_var": 13246357.464601737,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 1207217.8823399188,
+      "intel_var": 9094369.552872876,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-09-10",
-      "amd_var": 6158251.947366051,
-      "intel_var": 13246357.464601737,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 1207217.8823399188,
+      "intel_var": 9094369.552872876,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-09-11",
-      "amd_var": 6158251.947366051,
-      "intel_var": 13246357.464601737,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 1207217.8823399188,
+      "intel_var": 9094369.552872876,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-09-12",
-      "amd_var": 6158251.947366051,
-      "intel_var": 13246357.464601737,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 1207217.8823399188,
+      "intel_var": 9094369.552872876,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-09-13",
-      "amd_var": 6158251.947366051,
-      "intel_var": 13246357.464601737,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 1207217.8823399188,
+      "intel_var": 9094369.552872876,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-09-14",
-      "amd_var": 6158251.947366051,
-      "intel_var": 13246357.464601737,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 1207217.8823399188,
+      "intel_var": 9094369.552872876,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-09-15",
-      "amd_var": 6045927.178162064,
-      "intel_var": 13327665.884628076,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 1122086.242153872,
+      "intel_var": 9303244.804202616,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-09-16",
-      "amd_var": 6045927.178162064,
-      "intel_var": 13327665.884628076,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 1122086.242153872,
+      "intel_var": 9303244.804202616,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-09-17",
-      "amd_var": 6192754.547667768,
-      "intel_var": 13273822.339699646,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 1228210.4531199576,
+      "intel_var": 9168561.268076606,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-09-18",
-      "amd_var": 6192754.547667768,
-      "intel_var": 13273822.339699646,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 1228210.4531199576,
+      "intel_var": 9168561.268076606,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-09-19",
-      "amd_var": 6192754.547667768,
-      "intel_var": 13273822.339699646,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 1228210.4531199576,
+      "intel_var": 9168561.268076606,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-09-20",
-      "amd_var": 6192754.547667768,
-      "intel_var": 13273822.339699646,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 1228210.4531199576,
+      "intel_var": 9168561.268076606,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-09-21",
-      "amd_var": 6192754.547667768,
-      "intel_var": 13273822.339699646,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 1228210.4531199576,
+      "intel_var": 9168561.268076606,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-09-22",
-      "amd_var": 6192754.547667768,
-      "intel_var": 13273822.339699646,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 1228210.4531199576,
+      "intel_var": 9168561.268076606,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-09-23",
-      "amd_var": 6154718.103918965,
-      "intel_var": 13464420.414235098,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 1419582.8206884125,
+      "intel_var": 9546933.623537753,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-09-24",
-      "amd_var": 6196573.650748833,
-      "intel_var": 12893485.672073072,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 1259761.5348604,
+      "intel_var": 8802437.084793018,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-09-25",
-      "amd_var": 6195678.747661628,
-      "intel_var": 12894479.83633252,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 1260095.7186142919,
+      "intel_var": 8804602.984383846,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-09-26",
-      "amd_var": 6208067.762124499,
-      "intel_var": 13350436.941713043,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 1509240.7193368336,
+      "intel_var": 9484644.591876099,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-09-27",
-      "amd_var": 6156000.988522045,
-      "intel_var": 12897299.748787135,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 1417061.9484754829,
+      "intel_var": 8967993.133835947,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-09-28",
-      "amd_var": 6159516.572663276,
-      "intel_var": 12897161.264551016,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 1417173.015130341,
+      "intel_var": 8967816.49915361,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-09-29",
-      "amd_var": 6149745.612339243,
-      "intel_var": 12439123.792519713,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 1237713.0831139046,
+      "intel_var": 8373470.212368724,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-09-30",
-      "amd_var": 6355411.983140152,
-      "intel_var": 12945517.75460452,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 1338522.1973145758,
+      "intel_var": 8776489.032624293,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-10-01",
-      "amd_var": 6293202.617160762,
-      "intel_var": 13461324.334366146,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 1323997.5111149705,
+      "intel_var": 9338661.53044779,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-10-02",
-      "amd_var": 7129067.369936351,
-      "intel_var": 13906704.964814639,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 1738300.6959631997,
+      "intel_var": 9412720.079182103,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-10-03",
-      "amd_var": 7008245.952962534,
-      "intel_var": 13720037.10343805,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 1577566.4696091511,
+      "intel_var": 9190465.85159721,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-10-04",
-      "amd_var": 6733518.500227308,
-      "intel_var": 13592365.588958055,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 1361336.3625976047,
+      "intel_var": 9102127.714222237,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-10-05",
-      "amd_var": 6733518.500227308,
-      "intel_var": 13592365.588958055,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 1361336.3625976047,
+      "intel_var": 9102127.714222237,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-10-06",
-      "amd_var": 6802910.358692015,
-      "intel_var": 13661583.063165229,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 1412625.636443421,
+      "intel_var": 9152768.617246784,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-10-07",
-      "amd_var": 6873706.8613506965,
-      "intel_var": 13668780.009218073,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 1365808.008771246,
+      "intel_var": 9021233.25718714,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-10-08",
-      "amd_var": 6791352.050309365,
-      "intel_var": 13561024.916818023,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 1301244.6618874555,
+      "intel_var": 8944179.936739763,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-10-09",
-      "amd_var": 7054181.389629088,
-      "intel_var": 13717122.251039732,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 1538274.5585678348,
+      "intel_var": 9137658.219304802,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-10-10",
-      "amd_var": 6756797.709467322,
-      "intel_var": 14307737.213046446,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 1332693.5564503437,
+      "intel_var": 9746634.39505822,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-10-11",
-      "amd_var": 6822136.699752408,
-      "intel_var": 14452565.345077584,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 1383944.3539808523,
+      "intel_var": 9877116.145627432,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-10-12",
-      "amd_var": 6793460.368967761,
-      "intel_var": 14290019.300083648,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 1385929.0395670503,
+      "intel_var": 9755988.899276666,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-10-13",
-      "amd_var": 6272988.880302906,
-      "intel_var": 13017913.06785598,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 1034195.637414907,
+      "intel_var": 8629845.513988081,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-10-14",
-      "amd_var": 6474985.47504979,
-      "intel_var": 12970070.766722156,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 1182744.157362941,
+      "intel_var": 8528280.637751436,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-10-15",
       "amd_var": 1004474.8979253575,
       "intel_var": 8313449.497880957,
-      "method": "closed-positive-frontier-v2"
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-10-16",
-      "amd_var": 6280449.097989935,
-      "intel_var": 12948581.676681103,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 1021050.0311492933,
+      "intel_var": 8509085.080109272,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-10-17",
-      "amd_var": 6298153.071270162,
-      "intel_var": 12969580.90460417,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 1033964.0823338199,
+      "intel_var": 8530171.816068856,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-10-18",
-      "amd_var": 6613813.625703476,
-      "intel_var": 14354288.169896662,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 1240054.8710689428,
+      "intel_var": 9808137.09265103,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-10-19",
-      "amd_var": 6573571.80072798,
-      "intel_var": 14370143.47728702,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 1210539.8473986418,
+      "intel_var": 9840069.60975935,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-10-20",
-      "amd_var": 6505799.359040068,
-      "intel_var": 14249270.011692422,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 1172038.8697666654,
+      "intel_var": 9744452.919816826,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-10-21",
-      "amd_var": 7462979.1501133,
-      "intel_var": 13949282.683796752,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 1547114.009875878,
+      "intel_var": 8958095.043616671,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-10-22",
-      "amd_var": 7446063.362492565,
-      "intel_var": 13887994.317151716,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 1538778.0713444126,
+      "intel_var": 8900311.002832849,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-10-23",
-      "amd_var": 7535111.611214687,
-      "intel_var": 14662192.263158502,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 1609550.397713085,
+      "intel_var": 9674762.74943341,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-10-24",
-      "amd_var": 7443777.484863947,
-      "intel_var": 14475869.392075602,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 1530442.3120507607,
+      "intel_var": 9500953.887815798,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-10-25",
-      "amd_var": 7446242.408808649,
-      "intel_var": 14563260.842175283,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 1509719.766355387,
+      "intel_var": 9582177.224602947,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-10-26",
-      "amd_var": 7799240.784602782,
-      "intel_var": 14911710.412107373,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 1690076.0477300882,
+      "intel_var": 9796704.851776965,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-10-27",
-      "amd_var": 7801400.999642998,
-      "intel_var": 14915091.370050728,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 1689498.0850186097,
+      "intel_var": 9793239.059906166,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-10-28",
-      "amd_var": 7891048.612900667,
-      "intel_var": 15194903.792331463,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 1767498.2352916072,
+      "intel_var": 10062066.54467337,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-10-29",
-      "amd_var": 7777691.085913815,
-      "intel_var": 14431868.511035245,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 1660425.079713394,
+      "intel_var": 9306223.02090398,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-10-30",
-      "amd_var": 7729075.115552045,
-      "intel_var": 14418995.964130694,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 1649472.9752484171,
+      "intel_var": 9337726.118414253,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-10-31",
-      "amd_var": 7798747.645080887,
-      "intel_var": 15125191.413507711,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 1688108.3512345625,
+      "intel_var": 10028094.969559535,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-11-01",
-      "amd_var": 7465210.592081428,
-      "intel_var": 14747198.188808544,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 1763046.387640578,
+      "intel_var": 9973410.116958171,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-11-02",
-      "amd_var": 7652377.550568905,
-      "intel_var": 15334126.287433902,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 1803347.769020364,
+      "intel_var": 10463550.327065185,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-11-03",
-      "amd_var": 7645862.586227285,
-      "intel_var": 15315920.427437719,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 1799044.457809464,
+      "intel_var": 10446639.551364796,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-11-04",
-      "amd_var": 7638818.525869679,
-      "intel_var": 15396020.093486395,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 1803431.8921068027,
+      "intel_var": 10528592.182195447,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-11-05",
-      "amd_var": 7753018.56578063,
-      "intel_var": 15481897.46770343,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 1879013.020916739,
+      "intel_var": 10620170.931090252,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-11-06",
-      "amd_var": 7761062.85818925,
-      "intel_var": 15511674.446933057,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 1887119.4929600165,
+      "intel_var": 10648817.512485858,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-11-07",
-      "amd_var": 8037751.638583884,
-      "intel_var": 15395874.573929047,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 1968973.613185005,
+      "intel_var": 10352040.81582864,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-11-08",
-      "amd_var": 8069287.666836914,
-      "intel_var": 15426626.36626301,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 2000064.8005645534,
+      "intel_var": 10399130.458167234,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-11-09",
-      "amd_var": 8049860.447776131,
-      "intel_var": 15308580.26964143,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 1816408.1162399643,
+      "intel_var": 10114569.941201147,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-11-10",
-      "amd_var": 1206249.5709115993,
+      "amd_var": 1206249.5709116003,
       "intel_var": 9617549.239323024,
-      "method": "closed-positive-frontier-v2"
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-11-11",
-      "amd_var": 1413720.2180222652,
-      "intel_var": 9935527.380500913,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 1413720.2180222655,
+      "intel_var": 9935527.380500916,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-11-12",
       "amd_var": 1299202.4053268165,
-      "intel_var": 9883102.055227311,
-      "method": "closed-positive-frontier-v2"
+      "intel_var": 9883102.055227313,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-11-13",
-      "amd_var": 1214135.096617217,
-      "intel_var": 9844551.921329428,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 1214135.0966172211,
+      "intel_var": 9844551.921329431,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-11-14",
       "amd_var": 1280989.5745284355,
       "intel_var": 9926096.640145555,
-      "method": "closed-positive-frontier-v2"
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-11-15",
-      "amd_var": 1224454.0094674965,
-      "intel_var": 9890550.99101552,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 1224454.0094674951,
+      "intel_var": 9890550.991015518,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-11-16",
-      "amd_var": 1397918.810265731,
-      "intel_var": 10037152.022266727,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 1397918.8102657278,
+      "intel_var": 10037152.022266721,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-11-17",
       "amd_var": 1397372.9457900152,
-      "intel_var": 10041197.60351649,
-      "method": "closed-positive-frontier-v2"
+      "intel_var": 10041197.603516491,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-11-18",
-      "amd_var": 1390187.7699279734,
-      "intel_var": 10464788.199347865,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 1390187.7699279771,
+      "intel_var": 10464788.199347872,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-11-19",
       "amd_var": 1954384.768345229,
       "intel_var": 12211897.228853948,
-      "method": "closed-positive-frontier-v2"
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-11-20",
       "amd_var": 1720168.837844273,
       "intel_var": 11216500.14019021,
-      "method": "closed-positive-frontier-v2"
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-11-21",
-      "amd_var": 1519690.6558332103,
-      "intel_var": 9837303.6067171,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 1519690.6558332057,
+      "intel_var": 9837303.606717095,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-11-22",
-      "amd_var": 1504662.5409113269,
-      "intel_var": 9867422.822697712,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 1504662.5409113232,
+      "intel_var": 9867422.82269771,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-11-23",
-      "amd_var": 1586271.2620163728,
+      "amd_var": 1586271.2620163702,
       "intel_var": 9900721.856015742,
-      "method": "closed-positive-frontier-v2"
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-11-24",
       "amd_var": 1585807.0434590569,
-      "intel_var": 9904382.653684061,
-      "method": "closed-positive-frontier-v2"
+      "intel_var": 9904382.653684063,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-11-25",
-      "amd_var": 1786395.6849936985,
-      "intel_var": 10448535.710357444,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 1786395.684993695,
+      "intel_var": 10448535.71035744,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-11-26",
-      "amd_var": 1797404.3049253365,
-      "intel_var": 10535898.070520101,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 1797404.3049253332,
+      "intel_var": 10535898.070520097,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-11-27",
-      "amd_var": 1635186.657954812,
+      "amd_var": 1635186.6579548144,
       "intel_var": 10099591.317029174,
-      "method": "closed-positive-frontier-v2"
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-11-28",
-      "amd_var": 1830617.7847376969,
+      "amd_var": 1830617.7847376957,
       "intel_var": 10588489.976069435,
-      "method": "closed-positive-frontier-v2"
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-11-29",
       "amd_var": 1839049.8442465868,
       "intel_var": 10630932.34190076,
-      "method": "closed-positive-frontier-v2"
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-11-30",
       "amd_var": 1838637.7500418918,
       "intel_var": 10629913.020507932,
-      "method": "closed-positive-frontier-v2"
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-12-02",
-      "amd_var": 1798689.2460788875,
+      "amd_var": 1798689.246078885,
       "intel_var": 10422600.152411211,
-      "method": "closed-positive-frontier-v2"
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-12-03",
-      "amd_var": 1798689.2460788875,
+      "amd_var": 1798689.246078885,
       "intel_var": 10422600.152411211,
-      "method": "closed-positive-frontier-v2"
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-12-04",
-      "amd_var": 2046633.4050248563,
-      "intel_var": 10820776.873648189,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 2046633.4050248587,
+      "intel_var": 10820776.873648196,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-12-05",
       "amd_var": 2017604.2881601015,
       "intel_var": 10454091.853042847,
-      "method": "closed-positive-frontier-v2"
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-12-06",
-      "amd_var": 2034309.8824222712,
-      "intel_var": 10488844.744608209,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 2034309.8824222717,
+      "intel_var": 10488844.744608212,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-12-07",
-      "amd_var": 1935261.462268618,
-      "intel_var": 10213028.111856423,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 1935261.4622686233,
+      "intel_var": 10213028.111856427,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-12-08",
-      "amd_var": 2047952.2503404878,
-      "intel_var": 10552683.841517873,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 2047952.2503404894,
+      "intel_var": 10552683.841517877,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-12-09",
       "amd_var": 2001011.0769701551,
       "intel_var": 10420962.533879247,
-      "method": "closed-positive-frontier-v2"
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-12-10",
-      "amd_var": 2001799.7730328825,
-      "intel_var": 10571044.64242932,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 2001799.7730328867,
+      "intel_var": 10571044.642429324,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-12-11",
-      "amd_var": 2010725.2609661834,
-      "intel_var": 10591108.289691025,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 2010725.2609661832,
+      "intel_var": 10591108.289691024,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-12-12",
-      "amd_var": 2032062.5041291665,
+      "amd_var": 2032062.504129165,
       "intel_var": 10658058.431712924,
-      "method": "closed-positive-frontier-v2"
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-12-13",
-      "amd_var": 1938730.489289588,
+      "amd_var": 1938730.4892895888,
       "intel_var": 10469706.32402944,
-      "method": "closed-positive-frontier-v2"
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-12-15",
-      "amd_var": 1924260.7637028198,
+      "amd_var": 1924260.7637028235,
       "intel_var": 10433903.217282651,
-      "method": "closed-positive-frontier-v2"
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-12-16",
-      "amd_var": 1984570.2930202582,
-      "intel_var": 10529489.158789163,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 1984570.2930202596,
+      "intel_var": 10529489.158789165,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-12-17",
-      "amd_var": 2018103.5008832538,
+      "amd_var": 2018103.5008832507,
       "intel_var": 10645584.226731312,
-      "method": "closed-positive-frontier-v2"
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-12-18",
-      "amd_var": 1960724.2539052137,
+      "amd_var": 1960724.2539052113,
       "intel_var": 10554103.63349917,
-      "method": "closed-positive-frontier-v2"
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-12-19",
       "amd_var": 2007140.266741177,
       "intel_var": 10586021.2676306,
-      "method": "closed-positive-frontier-v2"
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-12-20",
       "amd_var": 2048920.1535367686,
       "intel_var": 10626340.130007919,
-      "method": "closed-positive-frontier-v2"
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-12-21",
-      "amd_var": 1982035.1153247282,
-      "intel_var": 10506448.741760816,
-      "method": "closed-positive-frontier-v2"
+      "amd_var": 1982035.115324721,
+      "intel_var": 10506448.74176081,
+      "method": "mainstream-frontier-v3"
     },
     {
       "date": "2026-12-22",
       "amd_var": 2002605.9878220898,
       "intel_var": 10552362.146299914,
-      "method": "closed-positive-frontier-v2"
+      "method": "mainstream-frontier-v3"
     }
   ]
 }
