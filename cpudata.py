@@ -1,11 +1,8 @@
 # %%
-from bs4 import BeautifulSoup, Tag
-import requests
 import numpy as np
 import pandas as pd
 from matplotlib import lines, pyplot as plt
 import darkmode_orange
-from scipy.stats import linregress
 from matplotlib.markers import MarkerStyle
 from sklearn.neighbors import NearestNeighbors
 from sklearn.cluster import KMeans
@@ -13,8 +10,10 @@ from pathlib import Path
 from datetime import datetime, timezone
 import json
 
-from snapshots import build_snapshot, parse_price_usd_cents, write_snapshot
-from var_metric import EXCLUDED_FAMILIES, MAX_PRICE_USD, VAR_METHOD, calc_auc_above_regression, mainstream, terminal_crossing
+from history import add_day
+from passmark import EXCLUDED_FAMILIES, LIST_URL, PRICE_RANGE_USD, fetch, in_stock
+from snapshots import build_snapshot, write_snapshot
+from var_metric import VAR_METHOD, measure
 
 pd.options.display.float_format = '{:,.0f}'.format
 
@@ -27,114 +26,24 @@ def display(df):
     print(df.to_string())
 
 # %%
-"""
-extract cpu data from each row in the table
-example HTML:
-
-<div class="chart_subheader">
-    <div class="chart_tabletitle1">CPU</div> <div class="chart_tabletitle2">Avarage CPU Mark</div> <div class="chart_tabletitle3">Price (USD)</div> <div class="chart_tabletitle4">First Seen</div>
-</div>
-<div class="chart_body">
-    <ul class="chartlist">
-        <li id="rk5573">
-            <span class="more_details" onclick="x( event, 87, 7, 6, 2, 'NA');"></span> <a href="cpu.php?cpu=AMD+Ryzen+5+5600X3D&amp;id=5573"> <span class="prdname">AMD Ryzen 5 5600X3D</span>
-            <div><span class="index orange" style="width: 19%">(19%)</span></div> <span class="count">22,035</span>
-            <span class="price-neww">NA</span> <span class="first-seen">Q2 2023</span> </a> </li>
-        <li id="rk5533">
-            <span class="more_details" onclick="x( event, 17, 17, 16, 1, 'NA');"></span> <a href="cpu.php?cpu=Apple+M2+Ultra+24+Core&amp;id=5533"> <span class="prdname">Apple M2 Ultra 24 Core</span>
-            <div><span class="index orange" style="width: 42%">(42%)</span></div> <span class="count">48,279</span>
-            <span class="price-neww">NA</span> <span class="first-seen">Q2 2023</span> </a> </li>
-        <li id="rk5490">
-    </ul>
-</div>
-"""
-SOURCE_URL = "https://www.cpubenchmark.net/desktop.html#cpumark"
 captured_at = datetime.now(timezone.utc)
 analysis_date = captured_at.date().isoformat()
-headers = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36'}
-response = requests.get(SOURCE_URL, headers=headers, timeout=30)
-response.raise_for_status()
-page = BeautifulSoup(response.content, "html.parser")
-chart_body = page.find("div", class_="chart_body")
-assert isinstance(chart_body, Tag)
-observations = []
-for source_rank, li in enumerate(chart_body.find_all("li"), start=1):
-    name = li.find("span", class_="prdname").get_text(strip=True)
-    splits = name.split(" ")
-    brand = splits[0]
-    model = ' '.join(splits[1:])
-    raw_score = li.find("span", class_="count").get_text(strip=True)
-    raw_price = li.find("span", class_="price-neww").get_text(strip=True)
-    raw_cpu_id = li.get("id", "").removeprefix("rk")
-    first_seen = li.find("span", class_="first-seen")
-    source_link = li.find("a")
-    observations.append({
-        "cpu_id": int(raw_cpu_id) if raw_cpu_id.isdigit() else None,
-        "source_rank": source_rank,
-        "source_href": source_link.get("href") if source_link else None,
-        "name": name,
-        "brand": brand,
-        "model": model,
-        "score": int(raw_score.replace(",", "")),
-        "raw_score": raw_score,
-        "price_usd_cents": parse_price_usd_cents(raw_price),
-        "raw_price": raw_price,
-        "first_seen": first_seen.get_text(strip=True) if first_seen else None,
-    })
+response = fetch()
+chips = in_stock(response.text, analysis_date)
 
-snapshot = build_snapshot(observations, SOURCE_URL, response.content, captured_at)
+snapshot = build_snapshot([{
+    "cpu_id": chip.cpu_id,
+    "brand": chip.brand,
+    "model": chip.model,
+    "score": chip.score,
+    "price_usd_cents": round(chip.price * 100),
+} for chip in chips], LIST_URL, response.content, captured_at)
 snapshot_path, snapshot_sha256 = write_snapshot(snapshot, captured_at)
 print(f"Snapshot saved: {snapshot_path} ({snapshot_sha256})")
 
 # %% make df
-cpu = pd.DataFrame([{
-    "cpu_id": row["cpu_id"],
-    "brand": row["brand"],
-    "model": row["model"],
-    "score": row["score"],
-    "price": row["price_usd_cents"] / 100,
-} for row in mainstream(observations)])
+cpu = pd.DataFrame(chips)
 cpu["value"] = cpu.score / cpu.price
-
-# %%
-def prettyplot(df):
-    scatter = plt.scatter(df["price"], df["score"], c=df["value"], cmap="RdYlGn")
-    plt.colorbar(scatter)
-    plt.draw()  # Draw the plot to force color assignment
-    scatter.set_edgecolors(scatter.get_facecolor())  # Set edgecolors to be the same as facecolors
-    scatter.set_facecolors('none')
-
-def addexp(df):
-    # Perform linear regression
-    slope, intercept, r_value, p_value, std_err = linregress(df['price'], df['score'])
-    # plot the regression line
-    df["exp"] = slope * df["price"] + intercept
-
-# %%
-n=len(cpu)
-iteration = 0
-while n > 50:
-    fig = plt.figure(figsize=(8, 4))
-
-    plt.subplot(1, 2, 1)
-    prettyplot(cpu)
-    # drop everything below the regression line
-    addexp(cpu)
-    below_the_line = cpu["score"] < cpu["exp"]
-    cpu = cpu.loc[~below_the_line,:]
-    plt.plot(cpu["price"], cpu["exp"], "r-", label="Regression Line")
-    plt.title(f"cutoff regression n={n}")
-
-    plt.subplot(1, 2, 2)
-    addexp(cpu)
-    prettyplot(cpu)
-    plt.plot(cpu["price"], cpu["exp"], "r-", label="Regression Line");
-    plt.title(f"new regression n={len(cpu)}")
-
-    plt.savefig(OUTPUT_DIR / f"regression_{iteration}.png", dpi=150, bbox_inches='tight')
-    plt.close()
-    iteration += 1
-    n = len(cpu)
 
 # %% show df by value
 cpu = cpu.sort_values("value", ascending=False)
@@ -200,40 +109,18 @@ plt.close()
 # highest_value = [np.argmax(cpu[cpu.brand == brand].value) for brand in cpu.brand.unique()]
 
 # %% Calculate Value Above Replacement (VAR) for each brand
-def get_frontier(df):
-    """Calculate efficient frontier for a dataframe of CPUs."""
-    sorted_df = df.sort_values('price')
-    prices, scores = [], []
-    max_score = 0
-    for _, row in sorted_df.iterrows():
-        if row['score'] > max_score:
-            prices.append(row['price'])
-            scores.append(row['score'])
-            max_score = row['score']
-    return prices, scores
-
-# Fit regression to all CPUs (this is the "replacement level")
-slope, intercept, _, _, _ = linregress(cpu['price'], cpu['score'])
+result = measure(chips)
+slope, intercept = result["slope"], result["intercept"]
+var_results = result["var"]
+frontier_extensions = result["extensions"]
+brand_frontiers = {
+    brand: {"prices": [price for price, _ in points], "scores": [score for _, score in points]}
+    for brand, points in result["frontiers"].items()
+}
+price_min, price_max = cpu["price"].min(), cpu["price"].max()
 print(f"Regression: score = {slope:.2f} * price + {intercept:.2f}")
-
-# Get price range
-price_min, price_max = cpu['price'].min(), cpu['price'].max()
-
-# Calculate brand-specific frontiers and VAR
-var_results = {}
-brand_frontiers = {}
-frontier_extensions = {}
-for brand in ['AMD', 'Intel']:
-    brand_df = cpu[cpu.brand == brand]
-    if len(brand_df) > 0:
-        prices, scores = get_frontier(brand_df)
-        brand_frontiers[brand] = {'prices': prices, 'scores': scores}
-        var = calc_auc_above_regression(prices, scores, slope, intercept)
-        var_results[brand] = var
-        frontier_extensions[brand] = terminal_crossing(
-            prices[-1], scores[-1], slope, intercept
-        )
-        print(f"{brand} VAR: {var:,.0f}")
+for brand, var in var_results.items():
+    print(f"{brand} VAR: {var:,.0f}")
 
 # %% Plot brand frontiers with regression line
 fig = plt.figure(figsize=(10, 6))
@@ -285,44 +172,19 @@ plt.close()
 
 # %% Update history timeseries
 today = analysis_date
-history_file = OUTPUT_DIR / "history.json"
-if history_file.exists():
-    history = json.loads(history_file.read_text())
-else:
-    history = []
-
-# Only add if today's date isn't already in history
-if not any(h['date'] == today for h in history):
-    history.append({
-        'date': today,
-        'amd_var': var_results.get('AMD', 0),
-        'intel_var': var_results.get('Intel', 0),
-        'method': VAR_METHOD,
-    })
-    history_file.write_text(json.dumps(history, indent=2) + "\n")
-    print(f"History updated: {len(history)} entries")
-else:
-    # Update today's entry
-    for h in history:
-        if h['date'] == today:
-            h['amd_var'] = var_results.get('AMD', 0)
-            h['intel_var'] = var_results.get('Intel', 0)
-            h['method'] = VAR_METHOD
-    history_file.write_text(json.dumps(history, indent=2) + "\n")
-    print(f"History entry for {today} updated")
+history = add_day(chips, today)
 
 # %% Generate history chart
 if len(history) >= 1:
     fig = plt.figure(figsize=(10, 5))
-    dates = [h['date'] for h in history]
-    amd_vars = [h['amd_var'] / 1e6 for h in history]  # Convert to millions
-    intel_vars = [h['intel_var'] / 1e6 for h in history]
+    dates = [datetime.fromisoformat(h['date']) for h in history]
+    shares = [100 * h['intel_var'] / (h['amd_var'] + h['intel_var']) for h in history]
 
-    plt.plot(dates, amd_vars, 'ro-', linewidth=2, markersize=8, label='AMD')
-    plt.plot(dates, intel_vars, 'bs-', linewidth=2, markersize=8, label='Intel')
+    plt.plot(dates, shares, 'b-', linewidth=2, label='Intel')
+    plt.axhline(50, color='gray', linestyle='--')
 
     plt.xlabel('Date')
-    plt.ylabel('VAR (millions)')
+    plt.ylabel('Intel share of VAR (%)')
     plt.legend()
     plt.xticks(rotation=45, ha='right')
     plt.tight_layout()
@@ -381,7 +243,7 @@ html += """    </table>
     <p>CPUs clustered by price/performance. The white line shows the efficient frontier — Pareto-optimal CPUs where you can't get better performance without paying more.</p>
     <img src="clusters.png" alt="CPU Clusters">
 
-    <p>Data source: <a href="https://www.cpubenchmark.net/desktop.html">PassMark CPU Benchmark</a></p>
+    <p>Data source: <a href="https://www.cpubenchmark.net/cpu-list/all">PassMark CPU Benchmark</a></p>
 </body>
 </html>
 """
@@ -411,9 +273,7 @@ data = {
         "var_brands": ["AMD", "Intel"],
         "regression_brands": sorted(cpu["brand"].unique().tolist()),
         "excluded_families": EXCLUDED_FAMILIES,
-        "max_price_usd": MAX_PRICE_USD,
-        "regression_pruning_stop_count": 50,
-        "regression_pruning_iterations": iteration,
+        "price_range_usd": PRICE_RANGE_USD,
         "regression_input_count": len(cpu),
         "regression_input_cpu_ids": sorted(cpu["cpu_id"].astype(int).tolist()),
     },

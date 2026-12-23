@@ -1,26 +1,33 @@
-VAR_METHOD = "mainstream-frontier-v3"
+from scipy.stats import linregress
 
-# PassMark's desktop list also carries workstation (HEDT) and server chips, whose buyers pay for memory channels and
-# PCIe lanes that the score does not measure. One of them flattens the market line enough to change every result.
-EXCLUDED_FAMILIES = ("Threadripper", "EPYC", "Xeon")
-# No mainstream chip has come near this price, so one above it is probably a workstation family missing above.
-MAX_PRICE_USD = 1500
+from passmark import BRANDS
+
+VAR_METHOD = "in-stock-frontier-v4"
 
 
-def mainstream(observations):
-    """Return the priced observations of mainstream desktop chips."""
-    chips = [
-        row for row in observations
-        if row["price_usd_cents"] is not None
-        and not any(family in row["model"] for family in EXCLUDED_FAMILIES)
-    ]
-    too_dear = [row["name"] for row in chips if row["price_usd_cents"] > MAX_PRICE_USD * 100]
-    if too_dear:
-        raise ValueError(
-            f"Priced above ${MAX_PRICE_USD:,}: {', '.join(too_dear)}. "
-            "Add its family to EXCLUDED_FAMILIES, or raise MAX_PRICE_USD if it is a mainstream chip."
-        )
-    return chips
+def frontier(chips):
+    """Return the (price, score) points of the chips that nothing cheaper matches."""
+    points = []
+    for price, score in sorted((chip.price, chip.score) for chip in chips):
+        if points and score > points[-1][1] and price == points[-1][0]:
+            points[-1] = (price, score)
+        elif not points or score > points[-1][1]:
+            points.append((price, score))
+    return points
+
+
+def measure(chips):
+    """Score each brand by the area where its frontier runs above the market line."""
+    fit = linregress([chip.price for chip in chips], [chip.score for chip in chips])
+    line = float(fit.slope), float(fit.intercept)
+    frontiers = {brand: frontier([chip for chip in chips if chip.brand == brand]) for brand in BRANDS}
+    return {
+        "slope": line[0],
+        "intercept": line[1],
+        "frontiers": frontiers,
+        "extensions": {brand: terminal_crossing(*points[-1], *line) for brand, points in frontiers.items()},
+        "var": {brand: calc_auc_above_regression(*zip(*points), *line) for brand, points in frontiers.items()},
+    }
 
 
 def terminal_crossing(last_price, last_score, slope, intercept):

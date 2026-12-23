@@ -5,29 +5,18 @@ import platform
 import subprocess
 import tempfile
 from datetime import datetime, timezone
-from decimal import Decimal
 from pathlib import Path
 
 
-SCHEMA_VERSION = 1
+SCHEMA_VERSION = 2
 SNAPSHOT_ROOT = Path("data/snapshots")
 REPRODUCIBILITY_FILES = (
     Path("cpudata.py"),
+    Path("passmark.py"),
     Path("snapshots.py"),
     Path("var_metric.py"),
     Path("uv.lock"),
 )
-
-
-def parse_price_usd_cents(raw_price):
-    """Parse a PassMark price without losing cent precision."""
-    normalized = raw_price.replace(",", "").replace("$", "").replace("*", "").strip()
-    if normalized == "NA":
-        return None
-    cents = Decimal(normalized) * 100
-    if cents != cents.to_integral_value():
-        raise ValueError(f"price has sub-cent precision: {raw_price}")
-    return int(cents)
 
 
 def git_run_metadata():
@@ -62,7 +51,7 @@ def git_run_metadata():
 
 
 def build_snapshot(observations, source_url, source_content, captured_at):
-    """Build and validate a lossless snapshot of the scraped table."""
+    """Build and validate a snapshot of the chips a day's analysis uses."""
     if captured_at.tzinfo is None:
         raise ValueError("captured_at must be timezone-aware")
     if not observations:
