@@ -175,5 +175,6 @@
 {"date": "2026-09-02", "amd_var": 11834581.861018125, "intel_var": 15621543.064244542, "method": "in-stock-frontier-v4"},
 {"date": "2026-10-02", "amd_var": 11827634.105764024, "intel_var": 14516871.022205373, "method": "in-stock-frontier-v4"},
 {"date": "2026-11-02", "amd_var": 10697959.008319534, "intel_var": 13607393.543623697, "method": "in-stock-frontier-v4"},
-{"date": "2026-12-04", "amd_var": 8712389.313002687, "intel_var": 13807831.513018023, "method": "in-stock-frontier-v4"}
+{"date": "2026-12-04", "amd_var": 8712389.313002687, "intel_var": 13807831.513018023, "method": "in-stock-frontier-v4"},
+{"date": "2026-12-23", "amd_var": 9509019.533036426, "intel_var": 13301514.939175427, "method": "in-stock-frontier-v4"}
 ]
