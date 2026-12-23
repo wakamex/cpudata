@@ -42,7 +42,8 @@ snapshot_path, snapshot_sha256 = write_snapshot(snapshot, captured_at)
 print(f"Snapshot saved: {snapshot_path} ({snapshot_sha256})")
 
 # %% make df
-cpu = pd.DataFrame(chips)
+result = measure(chips)
+cpu = pd.DataFrame(result["kept"])
 cpu["value"] = cpu.score / cpu.price
 
 # %% show df by value
@@ -109,7 +110,6 @@ plt.close()
 # highest_value = [np.argmax(cpu[cpu.brand == brand].value) for brand in cpu.brand.unique()]
 
 # %% Calculate Value Above Replacement (VAR) for each brand
-result = measure(chips)
 slope, intercept = result["slope"], result["intercept"]
 var_results = result["var"]
 frontier_extensions = result["extensions"]
@@ -274,6 +274,7 @@ data = {
         "regression_brands": sorted(cpu["brand"].unique().tolist()),
         "excluded_families": EXCLUDED_FAMILIES,
         "price_range_usd": PRICE_RANGE_USD,
+        "chips_in_stock": len(chips),
         "regression_input_count": len(cpu),
         "regression_input_cpu_ids": sorted(cpu["cpu_id"].astype(int).tolist()),
     },

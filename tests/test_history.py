@@ -27,7 +27,8 @@ class HistoryTests(unittest.TestCase):
         self.assertFalse(history.frozen(june, []))
 
     def test_a_repeated_day_replaces_its_score_and_drops_other_methods(self):
-        chips = [chip("AMD", "a", 10, 50.0), chip("AMD", "b", 30, 100.0), chip("Intel", "c", 12, 60.0), chip("Intel", "d", 20, 200.0)]
+        chips = [chip("AMD", "a", 20, 50.0), chip("AMD", "b", 60, 100.0), chip("Intel", "c", 65, 150.0), chip("Intel", "d", 90, 250.0),
+                 chip("Intel", "e", 10, 220.0)]
         back = os.getcwd()
         with tempfile.TemporaryDirectory() as folder:
             os.chdir(folder)
