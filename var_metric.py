@@ -2,7 +2,9 @@ from scipy.stats import linregress
 
 from passmark import BRANDS
 
-VAR_METHOD = "one-cutoff-frontier-v6"
+VAR_METHOD = "two-cutoff-frontier-v7"
+# A third round leaves about 14 chips, too few to compare two brands.
+CUTOFFS = 2
 
 
 def frontier(chips):
@@ -24,13 +26,14 @@ def fit_line(chips):
 def measure(chips):
     """Score each brand by the area where its frontier runs above the market line.
 
-    Stores still list old chips at prices nobody should pay, which drag down a line fitted to everything. So the chips
-    below that first line are dropped and the market line is fitted to the rest. It is done once: each further cutoff
-    compares good chips with fewer and fewer of the very best, until one brand has everything.
+    Stores list plenty of cheap and overpriced chips that nobody should buy. Each round fits a line to the chips and
+    throws out the ones below it, and the last of those lines is the market line, so every chip left is above it.
+    Fitting it again to the winners would put the bar above nearly everything one of the brands sells.
     """
-    slope, intercept = fit_line(chips)
-    kept = [chip for chip in chips if chip.score >= slope * chip.price + intercept]
-    line = fit_line(kept)
+    kept = chips
+    for _ in range(CUTOFFS):
+        slope, intercept = line = fit_line(kept)
+        kept = [chip for chip in kept if chip.score >= slope * chip.price + intercept]
     frontiers = {brand: frontier([chip for chip in kept if chip.brand == brand]) for brand in BRANDS}
     return {
         "kept": kept,
