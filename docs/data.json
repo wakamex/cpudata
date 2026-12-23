@@ -75,17 +75,17 @@
   "brands": [
     {
       "brand": "AMD",
-      "count": 44,
-      "score": 32753.954545454544,
-      "price": 230.92386363636362,
-      "value": 156.56530478258532
+      "count": 42,
+      "score": 32379.04761904762,
+      "price": 222.65857142857143,
+      "value": 159.2382506649895
     },
     {
       "brand": "Intel",
-      "count": 97,
-      "score": 23563.876288659794,
-      "price": 157.8558762886598,
-      "value": 149.0035684257802
+      "count": 94,
+      "score": 22897.042553191488,
+      "price": 155.07840425531916,
+      "value": 144.12700824660328
     }
   ],
   "frontier": [
@@ -108,10 +108,6 @@
     {
       "price": 41.99,
       "score": 13161
-    },
-    {
-      "price": 72.9,
-      "score": 14620
     },
     {
       "price": 72.94,
@@ -167,10 +163,10 @@
     }
   ],
   "var": {
-    "AMD": 2486510.442595116,
-    "Intel": 6585193.1179101905
+    "AMD": 2314552.4235030143,
+    "Intel": 6322471.44437599
   },
-  "var_method": "one-cutoff-frontier-v5",
+  "var_method": "one-cutoff-frontier-v6",
   "brand_frontiers": {
     "AMD": [
       {
@@ -272,16 +268,20 @@
         "score": 10632
       },
       {
-        "price": 62.85,
-        "score": 10691
+        "price": 80.0,
+        "score": 10654
       },
       {
-        "price": 69.74,
-        "score": 11397
+        "price": 85.19,
+        "score": 11952
       },
       {
-        "price": 72.9,
-        "score": 14620
+        "price": 98.0,
+        "score": 13949
+      },
+      {
+        "price": 100.54,
+        "score": 14397
       },
       {
         "price": 114.0,
@@ -327,19 +327,19 @@
   },
   "frontier_extensions": {
     "AMD": null,
-    "Intel": 515.3190905848563
+    "Intel": 502.7567380685936
   },
   "regression": {
-    "slope": 125.64413018794475,
-    "intercept": 3733.1810942230186
+    "slope": 130.51912050423263,
+    "intercept": 2860.632719710313
   },
   "snapshot": {
-    "path": "data/snapshots/2026/12/23/2026-12-23T04-32-05Z.json",
-    "sha256": "c32ce9107a30d8a47717319f19621e6a508064d1f3282bc2f1594b716d374879"
+    "path": "data/snapshots/2026/12/23/2026-12-23T05-17-27Z.json",
+    "sha256": "a8efaee68ced3538f512079f2ad50c81de30edb42bee4b915e332fffefe6d40b"
   },
   "analysis": {
-    "captured_at": "2026-12-23T04:32:05.990003Z",
-    "metric": "one-cutoff-frontier-v5",
+    "captured_at": "2026-12-23T05:17:27.979196Z",
+    "metric": "one-cutoff-frontier-v6",
     "var_brands": [
       "AMD",
       "Intel"
@@ -358,28 +358,28 @@
       20,
       1500
     ],
-    "chips_in_stock": 314,
-    "regression_input_count": 141,
+    "chips_in_stock": 292,
+    "regression_input_count": 136,
     "regression_input_cpu_ids": [
+      803,
       813,
+      896,
+      1884,
       1896,
       1919,
+      1933,
       2227,
       2234,
       2236,
       2258,
       2275,
       2317,
-      2340,
       2565,
       2570,
       2578,
       2594,
       2598,
       2599,
-      2785,
-      2794,
-      2800,
       2874,
       2905,
       2910,
@@ -389,10 +389,7 @@
       2924,
       2929,
       2953,
-      3037,
-      3041,
-      3082,
-      3096,
+      2957,
       3097,
       3098,
       3099,
@@ -402,11 +399,11 @@
       3223,
       3240,
       3251,
+      3304,
       3335,
       3337,
-      3369,
-      3405,
       3443,
+      3461,
       3465,
       3477,
       3481,
@@ -486,7 +483,6 @@
       6326,
       6336,
       6338,
-      6344,
       6355,
       6423,
       6457,
@@ -496,7 +492,6 @@
       6549,
       6558,
       7036,
-      7074,
       7114,
       7221,
       7246,
@@ -507,1071 +502,1065 @@
   "history": [
     {
       "date": "2011-06-03",
-      "amd_var": 261326.43313604634,
-      "intel_var": 1477228.5247906393,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 230200.98597686487,
+      "intel_var": 896778.1079111292,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2011-07-01",
-      "amd_var": 257248.72921247606,
-      "intel_var": 1530534.471130778,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 214168.3090236403,
+      "intel_var": 862470.8341895802,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2011-08-03",
-      "amd_var": 305480.029272882,
-      "intel_var": 1453540.3860385872,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 248967.0214971927,
+      "intel_var": 710948.8458646404,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2011-09-01",
-      "amd_var": 316227.8910917887,
-      "intel_var": 1043211.9901458257,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 348861.65870737634,
+      "intel_var": 236242.44354326403,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2011-10-02",
-      "amd_var": 274988.7269464705,
-      "intel_var": 811992.4587626188,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 299531.95713830297,
+      "intel_var": 175071.14263751375,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2011-11-04",
-      "amd_var": 586807.5451484179,
-      "intel_var": 1052631.4233768496,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 244034.46236281318,
+      "intel_var": 315569.1760112252,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2011-12-02",
-      "amd_var": 229342.43392909042,
-      "intel_var": 477306.60071331065,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 159814.51730951676,
+      "intel_var": 148214.58462662608,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2012-01-04",
-      "amd_var": 196903.43277140972,
-      "intel_var": 1130286.8633026055,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 166606.45032073365,
+      "intel_var": 338207.0557167553,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2012-02-01",
-      "amd_var": 375978.3440374662,
-      "intel_var": 1015959.3735231631,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 217595.34626471496,
+      "intel_var": 263069.12147978635,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2012-03-01",
-      "amd_var": 356798.4641288458,
-      "intel_var": 776189.3732217432,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 257571.88072216406,
+      "intel_var": 160415.37716782745,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2012-04-03",
-      "amd_var": 406726.60061877384,
-      "intel_var": 888153.2731352232,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 332432.9368809133,
+      "intel_var": 153327.82269035213,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2012-05-03",
-      "amd_var": 266844.3790091004,
-      "intel_var": 1751888.2455131453,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 181453.73835598916,
+      "intel_var": 162692.59218254813,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2012-06-04",
-      "amd_var": 273880.12967827637,
-      "intel_var": 1326446.901038127,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 205160.14259031336,
+      "intel_var": 140623.74780672605,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2012-07-03",
-      "amd_var": 268105.28303596366,
-      "intel_var": 1239218.0886064947,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 179934.77700088423,
+      "intel_var": 68310.80453138944,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2012-08-04",
-      "amd_var": 204703.86419473082,
-      "intel_var": 460070.65145619184,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 197627.4372475234,
+      "intel_var": 105382.19626644673,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2012-09-01",
-      "amd_var": 248679.9437746701,
-      "intel_var": 1239715.2254380644,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 192154.8513950081,
+      "intel_var": 166138.7129587314,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2012-10-02",
-      "amd_var": 270908.9779121627,
-      "intel_var": 1099836.0236992522,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 219288.05033542268,
+      "intel_var": 140644.65634088995,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2012-11-01",
-      "amd_var": 789164.7311051929,
-      "intel_var": 1252625.8231841133,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 623411.2908755502,
+      "intel_var": 375578.892450956,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2012-12-03",
-      "amd_var": 806497.8763960922,
-      "intel_var": 1413642.1934192723,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 611537.4151275571,
+      "intel_var": 386380.5761084705,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2013-01-01",
-      "amd_var": 537101.7280635565,
-      "intel_var": 1070610.6510002431,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 307644.2013063956,
+      "intel_var": 53712.70545751933,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2013-02-02",
-      "amd_var": 640205.952992916,
-      "intel_var": 1112528.1684317037,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 327463.0761571665,
+      "intel_var": 64496.015217510794,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2013-03-01",
-      "amd_var": 634201.9036880373,
-      "intel_var": 1136669.028943954,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 357511.8946335651,
+      "intel_var": 104425.9664387893,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2013-04-01",
-      "amd_var": 511406.55929638096,
-      "intel_var": 703963.6221166562,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 337025.63917795575,
+      "intel_var": 88210.34596434035,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2013-05-03",
-      "amd_var": 536238.7287078894,
-      "intel_var": 698791.7339287439,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 365244.0797858543,
+      "intel_var": 117534.19505226785,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2013-06-02",
-      "amd_var": 655787.7082958084,
-      "intel_var": 1015163.6902700266,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 411312.77988453023,
+      "intel_var": 111677.66446690337,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2013-07-02",
-      "amd_var": 489316.97465612827,
-      "intel_var": 866494.9882106154,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 337285.4182327765,
+      "intel_var": 115694.24475017577,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2013-08-01",
-      "amd_var": 531890.9116735833,
-      "intel_var": 749172.7842439004,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 348609.9744158142,
+      "intel_var": 68987.0882269043,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2013-09-02",
-      "amd_var": 354485.2976677987,
-      "intel_var": 165090.56983109433,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 338181.10575349553,
+      "intel_var": 107942.91444752747,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2013-10-01",
-      "amd_var": 664874.4832196322,
-      "intel_var": 984219.8096172855,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 314212.07375900797,
+      "intel_var": 55171.59545009484,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2013-11-03",
-      "amd_var": 443006.28403916594,
-      "intel_var": 193517.55372666332,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 357321.0793812567,
+      "intel_var": 42039.98870668222,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2013-12-01",
-      "amd_var": 778461.0327397975,
-      "intel_var": 1133262.4848831373,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 446659.45321794756,
+      "intel_var": 47131.250918063844,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2014-01-01",
-      "amd_var": 612315.4426109225,
-      "intel_var": 599301.561700542,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 411897.8793232602,
+      "intel_var": 60641.443433836095,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2014-02-01",
-      "amd_var": 486343.6323427955,
-      "intel_var": 238483.31591177426,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 346147.6601501207,
+      "intel_var": 10776.355430448755,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2014-03-01",
-      "amd_var": 622264.4711958414,
-      "intel_var": 569768.458905668,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 429452.26936611324,
+      "intel_var": 69278.75990170786,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2014-04-04",
-      "amd_var": 684962.1526325716,
-      "intel_var": 886518.4361099602,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 451946.34720438265,
+      "intel_var": 120407.44042978915,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2014-05-03",
-      "amd_var": 738329.935501463,
-      "intel_var": 1026931.094185386,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 456957.28879453114,
+      "intel_var": 121440.74430827463,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2014-06-01",
-      "amd_var": 667255.2828180112,
-      "intel_var": 813083.2424503675,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 438151.48373959225,
+      "intel_var": 78270.69440326853,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2014-07-01",
-      "amd_var": 398195.93944339047,
-      "intel_var": 260763.46894882698,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 336234.51589133014,
+      "intel_var": 91494.28718021582,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2014-08-01",
-      "amd_var": 435384.46813638846,
-      "intel_var": 231406.08862175615,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 382795.09940579406,
+      "intel_var": 101178.64428452277,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2014-09-01",
-      "amd_var": 451542.6013665069,
-      "intel_var": 312260.8049179102,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 408478.737840177,
+      "intel_var": 162667.85589293315,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2014-10-02",
-      "amd_var": 598634.2410795793,
-      "intel_var": 721278.758641546,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 528115.9929939285,
+      "intel_var": 208482.13950851027,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2014-11-02",
-      "amd_var": 600691.1524558247,
-      "intel_var": 752287.0006201948,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 519141.8663196211,
+      "intel_var": 168186.80502343975,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2014-12-02",
-      "amd_var": 621755.0057072513,
-      "intel_var": 388073.2696840272,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 580415.7945196314,
+      "intel_var": 136353.61843727579,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2015-01-01",
-      "amd_var": 589545.8765679838,
-      "intel_var": 665639.1763178826,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 480771.8633461237,
+      "intel_var": 83806.98464473279,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2015-02-01",
-      "amd_var": 484358.1669282478,
-      "intel_var": 266901.6051277131,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 458801.2168530365,
+      "intel_var": 78012.01155170132,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2015-03-01",
-      "amd_var": 495371.5711276594,
-      "intel_var": 265064.7621709304,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 465104.85133307363,
+      "intel_var": 47456.243141059706,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2015-04-02",
-      "amd_var": 525094.193259468,
-      "intel_var": 299679.78777002497,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 471174.0583479487,
+      "intel_var": 65208.95875738631,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2015-05-02",
-      "amd_var": 587705.5924393269,
-      "intel_var": 353792.8984428809,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 555724.2364247827,
+      "intel_var": 106133.72104178074,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2015-06-02",
-      "amd_var": 571657.7311767375,
-      "intel_var": 369017.0266094433,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 532373.5341220613,
+      "intel_var": 130510.06504697484,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2015-07-02",
-      "amd_var": 626707.3563445492,
-      "intel_var": 422013.4065600582,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 544246.1677863039,
+      "intel_var": 55034.02898033939,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2015-08-01",
-      "amd_var": 616916.5542978715,
-      "intel_var": 473467.9175135955,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 581016.0409659683,
+      "intel_var": 125878.59430234486,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2015-09-01",
-      "amd_var": 550932.4671948788,
-      "intel_var": 381821.63841398986,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 562401.2556568648,
+      "intel_var": 131647.85839992357,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2015-10-02",
-      "amd_var": 571963.3872050393,
-      "intel_var": 391391.0345090825,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 528002.7232795958,
+      "intel_var": 64249.50111303681,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2015-11-03",
-      "amd_var": 568702.3892701305,
-      "intel_var": 418402.2863976652,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 498469.148414823,
+      "intel_var": 56486.330468073924,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2015-12-01",
-      "amd_var": 582996.876817673,
-      "intel_var": 520936.92681315774,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 571867.2270207447,
+      "intel_var": 135274.27700483153,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2016-01-03",
-      "amd_var": 539516.7785694192,
-      "intel_var": 367452.7012102623,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 533680.6355435174,
+      "intel_var": 121878.80689363513,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2016-02-01",
-      "amd_var": 525776.6458632057,
-      "intel_var": 307662.6083974573,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 513413.63058465964,
+      "intel_var": 81791.98207999516,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2016-03-03",
-      "amd_var": 742505.1156176135,
-      "intel_var": 1007970.526614517,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 581624.2571511513,
+      "intel_var": 179202.3028104036,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2016-04-01",
-      "amd_var": 677620.7353821888,
-      "intel_var": 667520.1549601232,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 581576.4210859331,
+      "intel_var": 116009.30670022588,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2016-05-04",
-      "amd_var": 790712.3270541043,
-      "intel_var": 925781.2375216377,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 660418.6037727098,
+      "intel_var": 174805.0895334505,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2016-06-02",
-      "amd_var": 815804.2206682303,
-      "intel_var": 1088039.836932863,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 585450.1299845314,
+      "intel_var": 111029.32911601407,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2016-07-02",
-      "amd_var": 742701.5086202442,
-      "intel_var": 1131544.4529033452,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 610216.7552277466,
+      "intel_var": 260260.20271877712,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2016-08-01",
-      "amd_var": 709042.2239562803,
-      "intel_var": 719906.1856105758,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 698337.1017506064,
+      "intel_var": 330996.02661288314,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2016-09-01",
-      "amd_var": 735680.8004512875,
-      "intel_var": 830460.6160153332,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 621757.0892055657,
+      "intel_var": 260627.3745773483,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2016-10-02",
-      "amd_var": 736007.4440171778,
-      "intel_var": 1036629.0241490502,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 654987.5672898849,
+      "intel_var": 265951.54005528544,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2016-11-01",
-      "amd_var": 768435.5026919153,
-      "intel_var": 1335325.6228325267,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 660373.8900378903,
+      "intel_var": 358627.5828421477,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2016-12-05",
-      "amd_var": 755888.7667203993,
-      "intel_var": 1423845.6245864592,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 695467.4743823144,
+      "intel_var": 365313.14444364375,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2017-01-05",
-      "amd_var": 790634.2038426802,
-      "intel_var": 1100276.5660183814,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 731859.4482072922,
+      "intel_var": 265445.510846849,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2017-02-01",
-      "amd_var": 713470.5340095703,
-      "intel_var": 1054743.9476511637,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 671493.971785648,
+      "intel_var": 444875.4788331308,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2017-03-03",
-      "amd_var": 1819709.8384684701,
-      "intel_var": 969397.3113598521,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 1252846.3528999174,
+      "intel_var": 418957.6487534705,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2017-04-07",
-      "amd_var": 2258354.6892862003,
-      "intel_var": 975314.5397288629,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 1608166.9469874667,
+      "intel_var": 322795.82725935435,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2017-05-06",
-      "amd_var": 2092466.4721636996,
-      "intel_var": 843862.4605986676,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 1617307.1734373483,
+      "intel_var": 326785.5569050416,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2017-06-02",
-      "amd_var": 2027811.689833866,
-      "intel_var": 1037631.0607666264,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 1646906.7252196998,
+      "intel_var": 353088.0103972563,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2017-07-01",
-      "amd_var": 2033063.3806912878,
-      "intel_var": 989018.2319495819,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 1750866.4689355842,
+      "intel_var": 362171.02331195667,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2017-08-17",
-      "amd_var": 1669392.3139538635,
-      "intel_var": 1789674.836506378,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 1510156.202498383,
+      "intel_var": 345938.42621264234,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2017-09-05",
-      "amd_var": 1810339.3220824345,
-      "intel_var": 2211997.8396029426,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 1603979.0193987377,
+      "intel_var": 314453.0927314697,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2017-10-03",
-      "amd_var": 1708820.5407631274,
-      "intel_var": 1951300.44824171,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 1572556.1307837272,
+      "intel_var": 385601.9426789897,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2017-11-01",
-      "amd_var": 2059129.3554726136,
-      "intel_var": 3101824.508608479,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 2037581.3358127386,
+      "intel_var": 553337.6371769558,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2017-12-06",
-      "amd_var": 1914104.2166294719,
-      "intel_var": 2949230.154746999,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 1446499.6155555993,
+      "intel_var": 1072686.6353457407,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2018-01-02",
-      "amd_var": 1984521.5794015853,
-      "intel_var": 3682891.398523365,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 1514657.2106440058,
+      "intel_var": 1312845.9554512133,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2018-02-14",
-      "amd_var": 1975743.809834131,
-      "intel_var": 3504045.3860788094,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 1867017.8666749783,
+      "intel_var": 1776826.6573430677,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2018-03-07",
-      "amd_var": 1865976.474477931,
-      "intel_var": 3146527.065688517,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 1457804.5783425674,
+      "intel_var": 1329805.453326018,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2018-04-12",
-      "amd_var": 1931647.508271419,
-      "intel_var": 3174207.730267985,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 1709478.913968893,
+      "intel_var": 1413552.567166783,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2018-05-23",
-      "amd_var": 2516127.7413287014,
-      "intel_var": 3027408.5860742573,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 2014629.0315361358,
+      "intel_var": 1280033.822762981,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2018-06-03",
-      "amd_var": 2788118.0749953203,
-      "intel_var": 3507687.4758243905,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 2385087.7922602845,
+      "intel_var": 1379592.0851498693,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2018-07-16",
-      "amd_var": 2295208.2298594243,
-      "intel_var": 1971782.003050609,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 1957383.7085875547,
+      "intel_var": 1070102.1992438757,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2018-08-13",
-      "amd_var": 2380118.308684686,
-      "intel_var": 2129952.886711528,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 1823245.2648520353,
+      "intel_var": 754493.6512746855,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2018-09-05",
-      "amd_var": 2267402.7265006034,
-      "intel_var": 1982877.3842573878,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 1820450.3200741461,
+      "intel_var": 884521.277731061,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2018-10-03",
-      "amd_var": 2380576.257491417,
-      "intel_var": 1491290.2567040515,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 1878236.4332041955,
+      "intel_var": 825141.741739161,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2018-11-04",
-      "amd_var": 2247143.028589538,
-      "intel_var": 1839965.3766964078,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 2040053.8346738908,
+      "intel_var": 1374351.31659807,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2018-12-09",
-      "amd_var": 2302601.915749595,
-      "intel_var": 2249909.742624701,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 1612473.335174745,
+      "intel_var": 824734.5651180036,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2019-01-10",
-      "amd_var": 2054989.1085235036,
-      "intel_var": 2034196.6333532785,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 1387594.4462375685,
+      "intel_var": 604131.3141705751,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2019-02-01",
-      "amd_var": 2275344.5754429833,
-      "intel_var": 2767276.425944783,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 1965490.6011666195,
+      "intel_var": 1755529.4257385142,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2019-03-02",
-      "amd_var": 1985952.0273729325,
-      "intel_var": 1946108.7567680038,
-      "method": "one-cutoff-frontier-v5"
-    },
-    {
-      "date": "2019-04-01",
-      "amd_var": 439401.40664615727,
-      "intel_var": 498343.2369465276,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 1369460.7431756398,
+      "intel_var": 731334.7673982714,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2019-05-03",
-      "amd_var": 2426930.216041661,
-      "intel_var": 3255239.3592413454,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 1903869.5261554318,
+      "intel_var": 1527681.3771337303,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2019-06-16",
-      "amd_var": 2112905.4212428,
-      "intel_var": 2444925.7762891892,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 1809304.0706709865,
+      "intel_var": 1545504.8914655573,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2019-07-14",
-      "amd_var": 4425914.565925106,
-      "intel_var": 1560541.8626742403,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 2544916.4326195284,
+      "intel_var": 560434.3851796177,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2019-08-03",
-      "amd_var": 4645058.3011432085,
-      "intel_var": 1587461.5829500773,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 2361645.0137197385,
+      "intel_var": 404363.96505312296,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2019-09-02",
-      "amd_var": 6886564.841964375,
-      "intel_var": 1140295.7033625331,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 2732656.4760114593,
+      "intel_var": 387700.1458368275,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2019-10-03",
-      "amd_var": 6826069.781658929,
-      "intel_var": 786099.5027153182,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 3189191.6816757736,
+      "intel_var": 322878.2934053744,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2019-11-11",
-      "amd_var": 7266668.826973099,
-      "intel_var": 1281504.0578689913,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 3942303.432156219,
+      "intel_var": 533114.4974443979,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2019-12-03",
-      "amd_var": 6937158.512149392,
-      "intel_var": 1002371.7543199625,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 4674205.29431559,
+      "intel_var": 584261.4246260901,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2020-01-05",
-      "amd_var": 10436483.13804989,
-      "intel_var": 1093381.2854155388,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 5956215.473299315,
+      "intel_var": 478489.28741237766,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2020-02-06",
-      "amd_var": 10926604.081259534,
-      "intel_var": 1098637.2272862536,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 6049585.516609366,
+      "intel_var": 244538.2163577159,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2020-03-05",
-      "amd_var": 9640191.588001588,
-      "intel_var": 754560.1252101986,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 6002911.292979242,
+      "intel_var": 478374.6387356473,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2020-04-01",
-      "amd_var": 11073323.478115939,
-      "intel_var": 444011.84549121105,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 5562350.614817114,
+      "intel_var": 240026.0280724325,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2020-05-01",
-      "amd_var": 9152380.832007302,
-      "intel_var": 414394.7125758825,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 4636353.936724971,
+      "intel_var": 311417.16419107426,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2020-06-03",
-      "amd_var": 8537776.550397968,
-      "intel_var": 598773.4767582156,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 5187165.02222596,
+      "intel_var": 320191.05370070087,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2020-07-02",
-      "amd_var": 7317386.492415637,
-      "intel_var": 544089.8405701094,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 4314754.578808157,
+      "intel_var": 312791.3872175477,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2020-08-03",
-      "amd_var": 7539789.0557894735,
-      "intel_var": 819151.4023150005,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 4206789.431496218,
+      "intel_var": 499600.25464276416,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2020-09-01",
-      "amd_var": 7259040.457535068,
-      "intel_var": 951262.7457110661,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 4882521.294064312,
+      "intel_var": 515226.1931213276,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2020-10-05",
-      "amd_var": 6759657.8899631435,
-      "intel_var": 931804.2207094299,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 4615990.034306144,
+      "intel_var": 610709.1056243728,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2020-11-01",
-      "amd_var": 6115745.556831596,
-      "intel_var": 694549.1897734965,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 4112522.1424968494,
+      "intel_var": 395961.092340102,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2020-12-02",
-      "amd_var": 5836795.483741885,
-      "intel_var": 988036.2824117164,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 3310657.0092737363,
+      "intel_var": 830524.6084065635,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2021-01-07",
-      "amd_var": 4617237.683497014,
-      "intel_var": 1044283.0626336155,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 4038977.550007711,
+      "intel_var": 804244.1083169227,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2021-02-02",
-      "amd_var": 5812873.108736403,
-      "intel_var": 1078057.5692324224,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 4827622.67361414,
+      "intel_var": 823503.0275108307,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2021-03-01",
-      "amd_var": 5992426.003278544,
-      "intel_var": 1045110.1835686138,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 3148014.82927459,
+      "intel_var": 684141.8807161629,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2021-04-02",
-      "amd_var": 6460634.489154124,
-      "intel_var": 1305945.6461994362,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 3803766.914727876,
+      "intel_var": 913612.6306815323,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2021-05-01",
-      "amd_var": 5860239.766856996,
-      "intel_var": 2134119.129070112,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 3335855.799909686,
+      "intel_var": 1783884.1991725196,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2021-06-02",
-      "amd_var": 4900583.41199317,
-      "intel_var": 1645697.1354155215,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 3355151.4718085886,
+      "intel_var": 1256406.7967790638,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2021-07-01",
-      "amd_var": 5295617.256992945,
-      "intel_var": 1317299.5589131922,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 3625132.834466785,
+      "intel_var": 991322.257810382,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2021-08-01",
-      "amd_var": 5764431.049187174,
-      "intel_var": 1256986.3443433251,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 4422582.65047577,
+      "intel_var": 1024635.2234607559,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2021-09-02",
-      "amd_var": 5930273.1339481,
-      "intel_var": 1203993.1466267148,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 4386415.804445699,
+      "intel_var": 854565.545277245,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2021-10-04",
-      "amd_var": 5593556.4753319295,
-      "intel_var": 1185786.8480862493,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 3997366.605750047,
+      "intel_var": 869281.5460475349,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2021-11-01",
-      "amd_var": 6317105.7364841215,
-      "intel_var": 1327382.2769875776,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 4552127.407944774,
+      "intel_var": 1108126.8038402875,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2021-12-01",
-      "amd_var": 3967371.1076777666,
-      "intel_var": 2439272.897453513,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 3487859.5593051747,
+      "intel_var": 2166072.751215847,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2022-01-01",
-      "amd_var": 6227341.8230463,
-      "intel_var": 4893086.922582271,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 4440568.07996651,
+      "intel_var": 3784711.2365089008,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2022-02-01",
-      "amd_var": 8025882.028511661,
-      "intel_var": 6633822.110385721,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 4683760.28913874,
+      "intel_var": 4322884.0721737,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2022-03-01",
-      "amd_var": 8457952.460205145,
-      "intel_var": 6627057.004817711,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 5405511.840433888,
+      "intel_var": 4487187.476248132,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2022-04-01",
-      "amd_var": 6926196.020250158,
-      "intel_var": 5673662.74367893,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 4155136.8950108085,
+      "intel_var": 3752172.6394396652,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2022-05-02",
-      "amd_var": 7957197.009152965,
-      "intel_var": 5973200.663353838,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 5460166.397381157,
+      "intel_var": 3827670.9854489015,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2022-06-02",
-      "amd_var": 6888294.94498257,
-      "intel_var": 4983409.901343755,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 4619648.42006301,
+      "intel_var": 3072007.5279141674,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2022-07-03",
-      "amd_var": 7505092.707171615,
-      "intel_var": 5492403.35661093,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 5348115.262104522,
+      "intel_var": 3516041.1373142255,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2022-08-01",
-      "amd_var": 9091496.07591287,
-      "intel_var": 6378472.572809712,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 5821697.727575431,
+      "intel_var": 3357330.173774891,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2022-09-02",
-      "amd_var": 7146577.648781815,
-      "intel_var": 4752315.092938814,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 5521203.167142637,
+      "intel_var": 3249093.37826077,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2022-10-02",
-      "amd_var": 11940244.945061848,
-      "intel_var": 3533682.312845383,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 7004442.811704166,
+      "intel_var": 1938293.4416503226,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2022-11-02",
-      "amd_var": 8089131.4691979,
-      "intel_var": 7373850.0790819805,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 5256127.318555149,
+      "intel_var": 4953602.091741025,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2022-12-05",
-      "amd_var": 9235928.613758171,
-      "intel_var": 7816387.949433313,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 6139321.225455485,
+      "intel_var": 5082629.262864044,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2023-01-03",
-      "amd_var": 7560100.229177281,
-      "intel_var": 5857472.495080306,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 5323017.425437354,
+      "intel_var": 3837030.3925028904,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2023-02-02",
-      "amd_var": 6383052.015177006,
-      "intel_var": 5186677.047210914,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 4784278.819515027,
+      "intel_var": 3401248.3296598652,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2023-03-01",
-      "amd_var": 5956556.694808044,
-      "intel_var": 4641812.1389494445,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 4359376.12302861,
+      "intel_var": 3179221.0036628824,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2023-04-01",
-      "amd_var": 5782318.731070461,
-      "intel_var": 4161726.316883499,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 4829760.576768603,
+      "intel_var": 3225901.4386414327,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2023-05-04",
-      "amd_var": 6374738.117824893,
-      "intel_var": 4126169.694832273,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 5190659.556780549,
+      "intel_var": 3000508.824648725,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2023-06-02",
-      "amd_var": 7055283.690176204,
-      "intel_var": 5115878.206619886,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 4717843.886391943,
+      "intel_var": 2942972.4321467234,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2023-07-01",
-      "amd_var": 7459821.91336456,
-      "intel_var": 4627668.333194041,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 4819060.581073964,
+      "intel_var": 2250420.6292473543,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2024-06-02",
-      "amd_var": 3713543.8646211377,
-      "intel_var": 3787529.213339084,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 2612957.140097392,
+      "intel_var": 2768310.7625939953,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2024-07-01",
-      "amd_var": 3991907.2130446937,
-      "intel_var": 3758654.576924635,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 2585256.1470081117,
+      "intel_var": 2470454.9577086964,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2024-08-01",
-      "amd_var": 3796211.7782237455,
-      "intel_var": 4204313.498589172,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 2612351.843595355,
+      "intel_var": 3099546.287344729,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2024-09-02",
-      "amd_var": 3078115.9402884976,
-      "intel_var": 3236774.9933048445,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 2610222.301153084,
+      "intel_var": 2787391.072275529,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2024-10-01",
-      "amd_var": 2675534.2030157833,
-      "intel_var": 2961573.914186048,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 1973799.7741071023,
+      "intel_var": 2305527.6420022366,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2024-11-01",
-      "amd_var": 2577701.6438441016,
-      "intel_var": 4151482.0389536326,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 1833385.746095155,
+      "intel_var": 3409949.504251762,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2024-12-01",
-      "amd_var": 2918908.5724597643,
-      "intel_var": 3599849.6428640857,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 1548151.5279995957,
+      "intel_var": 2251438.932321884,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2025-01-02",
-      "amd_var": 2354324.3253826727,
-      "intel_var": 4235737.664325133,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 1437563.7651365078,
+      "intel_var": 3376686.7835277207,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2025-02-01",
-      "amd_var": 3255110.609198931,
-      "intel_var": 5636170.41877513,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 1393504.2107802816,
+      "intel_var": 3674974.8077247776,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2025-03-02",
-      "amd_var": 4221794.73745111,
-      "intel_var": 4924550.327373184,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 3031367.9572009165,
+      "intel_var": 3717293.5810341216,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2025-04-01",
-      "amd_var": 1625969.7530412972,
-      "intel_var": 4240342.378254615,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 1016236.6379299811,
+      "intel_var": 3068085.231651918,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2025-05-01",
-      "amd_var": 2102807.2126441384,
-      "intel_var": 3865063.9142913218,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 1168658.8708632297,
+      "intel_var": 3042533.2338146046,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2025-06-02",
-      "amd_var": 3264018.855929235,
-      "intel_var": 4517797.961444939,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 1842694.0618535571,
+      "intel_var": 3253885.356948409,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2025-07-01",
-      "amd_var": 4104282.3295149617,
-      "intel_var": 5529086.517781322,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 3416595.524678552,
+      "intel_var": 4814018.959632558,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2025-08-01",
-      "amd_var": 4094290.053489144,
-      "intel_var": 5772324.003877871,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 3487533.267668621,
+      "intel_var": 5213975.607989027,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2025-09-01",
-      "amd_var": 4175100.563578785,
-      "intel_var": 6842374.3954570275,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 3732491.1673237556,
+      "intel_var": 6415281.8991098,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2025-10-01",
-      "amd_var": 4194439.18291485,
-      "intel_var": 6683731.586174356,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 3093837.1184727554,
+      "intel_var": 5667071.9031796735,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2025-11-02",
-      "amd_var": 4999934.909989023,
-      "intel_var": 6601768.8084251825,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 4412527.778764129,
+      "intel_var": 6040101.375657079,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2025-12-04",
-      "amd_var": 5525261.38567319,
-      "intel_var": 7859402.3338441625,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 5224506.600526851,
+      "intel_var": 7582304.265767475,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2026-01-02",
-      "amd_var": 4581435.938650468,
-      "intel_var": 7030191.645300062,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 4323609.747319906,
+      "intel_var": 6752268.023934947,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2026-02-14",
-      "amd_var": 4025406.8435151344,
-      "intel_var": 6824936.593309796,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 2203656.0029771593,
+      "intel_var": 4532990.75970441,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2026-03-04",
-      "amd_var": 5982608.74834158,
-      "intel_var": 8743502.116261695,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 5136514.873261488,
+      "intel_var": 7898049.99843775,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2026-04-03",
-      "amd_var": 5229805.68266761,
-      "intel_var": 7202983.519551695,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 4775609.477096779,
+      "intel_var": 6805362.316538279,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2026-05-04",
-      "amd_var": 7315627.053669044,
-      "intel_var": 10553081.42005374,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 6941991.1481138775,
+      "intel_var": 10043922.026399642,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2026-06-03",
-      "amd_var": 4983369.0336974375,
-      "intel_var": 7177540.030721024,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 4874720.157672206,
+      "intel_var": 7029245.597655508,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2026-07-03",
-      "amd_var": 5709952.751921918,
-      "intel_var": 9603197.500267202,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 4780368.138154638,
+      "intel_var": 8715427.430317665,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2026-08-02",
-      "amd_var": 4295421.568116878,
-      "intel_var": 8005120.559182211,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 3669364.2581569673,
+      "intel_var": 7131483.701764824,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2026-09-02",
-      "amd_var": 3557226.7894696537,
-      "intel_var": 7841104.697152568,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 2985767.950832021,
+      "intel_var": 7054760.230104477,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2026-10-02",
-      "amd_var": 4572121.824979001,
-      "intel_var": 7645244.738502357,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 4325486.876333636,
+      "intel_var": 7366907.579113432,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2026-11-02",
-      "amd_var": 4303817.762835513,
-      "intel_var": 7332297.576451408,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 3703361.0827986063,
+      "intel_var": 6292304.590678443,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2026-12-04",
-      "amd_var": 2172219.21176508,
-      "intel_var": 7341121.021546856,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 2129479.521058413,
+      "intel_var": 7086970.403231716,
+      "method": "one-cutoff-frontier-v6"
     },
     {
       "date": "2026-12-23",
-      "amd_var": 2486510.442595116,
-      "intel_var": 6585193.1179101905,
-      "method": "one-cutoff-frontier-v5"
+      "amd_var": 2314552.4235030143,
+      "intel_var": 6322471.44437599,
+      "method": "one-cutoff-frontier-v6"
     }
   ]
 }
