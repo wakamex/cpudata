@@ -15,6 +15,14 @@ def models(page, date="2026-12-04"):
 
 
 class InStockTests(unittest.TestCase):
+    def test_leaves_out_intel_core_chips_for_workstation_sockets(self):
+        workstation = ["Core i7 920", "Core i7 X 980", "Core i7-3960X", "Core i7-5820K", "Core i7-6900K", "Core i5-7640X",
+                       "Core i9-7900X", "Core i9-9980XE", "Core i9-10900X"]
+        desktop = ["Core i7-860", "Core i7-2600K", "Core i7-3770K", "Core i7-4790K", "Core i9-9900K", "Core i5-9400F",
+                   "Core i9-10900K", "Core i9-14900KS", "Core2 Extreme X9650", "Core Ultra 9 285K"]
+        page = "".join(row(f"Intel {name}", "10,000", "$200.00") for name in workstation + desktop)
+        self.assertEqual(desktop, models(page))
+
     def test_reads_a_row(self):
         padding = "".join(row(f"AMD Filler {i}", "1", "$100") for i in range(50))
         page = row("Intel Core i7-3770K @ 3.50GHz", "9,608", "$1,308.47") + padding + "</table>"

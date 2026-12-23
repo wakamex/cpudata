@@ -2,7 +2,7 @@ from scipy.stats import linregress
 
 from passmark import BRANDS
 
-VAR_METHOD = "one-cutoff-frontier-v5"
+VAR_METHOD = "one-cutoff-frontier-v6"
 
 
 def frontier(chips):

@@ -12,9 +12,14 @@ BRANDS = ("AMD", "Intel")
 PRICE_RANGE_USD = (20, 1500)
 # Buyers of workstation (HEDT) and server chips pay for memory channels and PCIe lanes that the score does not measure.
 EXCLUDED_FAMILIES = ("Threadripper", "EPYC", "Xeon", "Opteron")
+# Intel sold its own under ordinary Core names, so they go by model: the ones for sockets 1366, 2011, 2011-3 and 2066.
+INTEL_WORKSTATION = (
+    r"Core (i\d[ -])?(X )?(9[2-9]\dX?|3820|39[367]0[KX]|4820K|49[36]0[KX]|58[23]0K|59[36]0[KX]|68[05]0K|69[05]0[KX]"
+    r"|7640X|7740X|78[02]0X|79\d\dXE?|9800X|9[89]\d\dXE?|109\d\dXE?)\b"
+)
 # The list covers every kind of chip without saying which is which, so laptop, server and embedded ones go by name.
 NOT_DESKTOP = re.compile(
-    "|".join(EXCLUDED_FAMILIES)
+    "|".join([*EXCLUDED_FAMILIES, INTEL_WORKSTATION])
     + r"|Mobile|Embedded|Itanium|Atom|Turion|Pentium M|Core Duo|Ryzen (AI|Z)|\bPRO\b"
     r"|\d(M|MQ|MX|QM|XM|LM|UM|LE|QE|ME|EQ|TE|UE|UL|H|HE|HF|HK|HL|HQ|HS|HX|U|V|Y|G\d)\b|\d[A-Z]*E\b"
 )

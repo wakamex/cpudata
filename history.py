@@ -74,7 +74,12 @@ def rebuild(folder):
         if month < "201106":
             continue
         date = f"{path.name[:4]}-{path.name[4:6]}-{path.name[6:8]}"
-        chips = in_stock(path.read_text(errors="replace"), date)
+        try:
+            chips = in_stock(path.read_text(errors="replace"), date)
+        except ValueError as error:
+            # April 2019, when PassMark's list had lost most of its prices.
+            print(f"Left out {error}")
+            continue
         # This leaves out August 2023 to May 2024.
         if not frozen(chips, previous):
             scores.append(score_entry(chips, date))
