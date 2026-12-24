@@ -1,0 +1,2115 @@
+{
+  "captured_at": "2026-12-24T13:25:13.490854Z",
+  "observations": [
+    {
+      "brand": "AMD",
+      "cpu_id": 2146,
+      "model": "A10-7700K APU",
+      "price_usd_cents": 11802,
+      "score": 3193
+    },
+    {
+      "brand": "AMD",
+      "cpu_id": 2133,
+      "model": "A10-7850K APU",
+      "price_usd_cents": 12802,
+      "score": 3389
+    },
+    {
+      "brand": "AMD",
+      "cpu_id": 2900,
+      "model": "A10-9700",
+      "price_usd_cents": 16299,
+      "score": 3546
+    },
+    {
+      "brand": "AMD",
+      "cpu_id": 18,
+      "model": "A4-3400 APU",
+      "price_usd_cents": 7995,
+      "score": 1069
+    },
+    {
+      "brand": "AMD",
+      "cpu_id": 1494,
+      "model": "A6-5400K APU",
+      "price_usd_cents": 4901,
+      "score": 1287
+    },
+    {
+      "brand": "AMD",
+      "cpu_id": 2903,
+      "model": "A6-9500",
+      "price_usd_cents": 9999,
+      "score": 1881
+    },
+    {
+      "brand": "AMD",
+      "cpu_id": 2489,
+      "model": "A8-7650K",
+      "price_usd_cents": 8802,
+      "score": 3115
+    },
+    {
+      "brand": "AMD",
+      "cpu_id": 3384,
+      "model": "A8-7680",
+      "price_usd_cents": 5000,
+      "score": 3519
+    },
+    {
+      "brand": "AMD",
+      "cpu_id": 1503,
+      "model": "Athlon 4",
+      "price_usd_cents": 3802,
+      "score": 182
+    },
+    {
+      "brand": "AMD",
+      "cpu_id": 101,
+      "model": "Athlon 7850 Dual-Core",
+      "price_usd_cents": 6909,
+      "score": 1058
+    },
+    {
+      "brand": "AMD",
+      "cpu_id": 132,
+      "model": "Athlon II X2 240",
+      "price_usd_cents": 2202,
+      "score": 1066
+    },
+    {
+      "brand": "AMD",
+      "cpu_id": 142,
+      "model": "Athlon II X2 265",
+      "price_usd_cents": 9995,
+      "score": 1345
+    },
+    {
+      "brand": "AMD",
+      "cpu_id": 143,
+      "model": "Athlon II X2 270",
+      "price_usd_cents": 5995,
+      "score": 1344
+    },
+    {
+      "brand": "AMD",
+      "cpu_id": 171,
+      "model": "Athlon II X4 640",
+      "price_usd_cents": 4802,
+      "score": 2295
+    },
+    {
+      "brand": "AMD",
+      "cpu_id": 189,
+      "model": "Athlon LE-1640",
+      "price_usd_cents": 13995,
+      "score": 430
+    },
+    {
+      "brand": "AMD",
+      "cpu_id": 201,
+      "model": "Athlon X2 Dual Core BE-2300",
+      "price_usd_cents": 8995,
+      "score": 570
+    },
+    {
+      "brand": "AMD",
+      "cpu_id": 2362,
+      "model": "Athlon X4 860K",
+      "price_usd_cents": 7979,
+      "score": 3411
+    },
+    {
+      "brand": "AMD",
+      "cpu_id": 1814,
+      "model": "FX-4300 Quad-Core",
+      "price_usd_cents": 4404,
+      "score": 3010
+    },
+    {
+      "brand": "AMD",
+      "cpu_id": 1781,
+      "model": "FX-6300 Six-Core",
+      "price_usd_cents": 14999,
+      "score": 4235
+    },
+    {
+      "brand": "AMD",
+      "cpu_id": 263,
+      "model": "FX-8150 Eight-Core",
+      "price_usd_cents": 8802,
+      "score": 5303
+    },
+    {
+      "brand": "AMD",
+      "cpu_id": 1825,
+      "model": "FX-8300 Eight-Core",
+      "price_usd_cents": 9802,
+      "score": 5330
+    },
+    {
+      "brand": "AMD",
+      "cpu_id": 1780,
+      "model": "FX-8350 Eight-Core",
+      "price_usd_cents": 19999,
+      "score": 6097
+    },
+    {
+      "brand": "AMD",
+      "cpu_id": 2347,
+      "model": "FX-8370 Eight-Core",
+      "price_usd_cents": 25202,
+      "score": 6170
+    },
+    {
+      "brand": "AMD",
+      "cpu_id": 2014,
+      "model": "FX-9590 Eight-Core",
+      "price_usd_cents": 22202,
+      "score": 6836
+    },
+    {
+      "brand": "AMD",
+      "cpu_id": 333,
+      "model": "Phenom II X2 555",
+      "price_usd_cents": 11999,
+      "score": 1310
+    },
+    {
+      "brand": "AMD",
+      "cpu_id": 364,
+      "model": "Phenom II X4 910e",
+      "price_usd_cents": 10099,
+      "score": 2141
+    },
+    {
+      "brand": "AMD",
+      "cpu_id": 3029,
+      "model": "Ryzen 3 1200",
+      "price_usd_cents": 18339,
+      "score": 6271
+    },
+    {
+      "brand": "AMD",
+      "cpu_id": 3186,
+      "model": "Ryzen 3 2200G",
+      "price_usd_cents": 9999,
+      "score": 6697
+    },
+    {
+      "brand": "AMD",
+      "cpu_id": 3497,
+      "model": "Ryzen 3 3200G",
+      "price_usd_cents": 7980,
+      "score": 6965
+    },
+    {
+      "brand": "AMD",
+      "cpu_id": 4832,
+      "model": "Ryzen 3 4100",
+      "price_usd_cents": 10359,
+      "score": 11042
+    },
+    {
+      "brand": "AMD",
+      "cpu_id": 2984,
+      "model": "Ryzen 5 1600",
+      "price_usd_cents": 15700,
+      "score": 12236
+    },
+    {
+      "brand": "AMD",
+      "cpu_id": 3183,
+      "model": "Ryzen 5 2400G",
+      "price_usd_cents": 5072,
+      "score": 8705
+    },
+    {
+      "brand": "AMD",
+      "cpu_id": 3243,
+      "model": "Ryzen 5 2600",
+      "price_usd_cents": 30299,
+      "score": 13114
+    },
+    {
+      "brand": "AMD",
+      "cpu_id": 3498,
+      "model": "Ryzen 5 3400G",
+      "price_usd_cents": 11000,
+      "score": 9139
+    },
+    {
+      "brand": "AMD",
+      "cpu_id": 3592,
+      "model": "Ryzen 5 3500X",
+      "price_usd_cents": 8639,
+      "score": 13161
+    },
+    {
+      "brand": "AMD",
+      "cpu_id": 3481,
+      "model": "Ryzen 5 3600",
+      "price_usd_cents": 12231,
+      "score": 17642
+    },
+    {
+      "brand": "AMD",
+      "cpu_id": 3494,
+      "model": "Ryzen 5 3600X",
+      "price_usd_cents": 7522,
+      "score": 18108
+    },
+    {
+      "brand": "AMD",
+      "cpu_id": 4816,
+      "model": "Ryzen 5 4500",
+      "price_usd_cents": 9166,
+      "score": 15912
+    },
+    {
+      "brand": "AMD",
+      "cpu_id": 4807,
+      "model": "Ryzen 5 5500",
+      "price_usd_cents": 10200,
+      "score": 19251
+    },
+    {
+      "brand": "AMD",
+      "cpu_id": 4811,
+      "model": "Ryzen 5 5600",
+      "price_usd_cents": 10999,
+      "score": 21491
+    },
+    {
+      "brand": "AMD",
+      "cpu_id": 5885,
+      "model": "Ryzen 5 5600GT",
+      "price_usd_cents": 24999,
+      "score": 20057
+    },
+    {
+      "brand": "AMD",
+      "cpu_id": 6355,
+      "model": "Ryzen 5 5600T",
+      "price_usd_cents": 16973,
+      "score": 21824
+    },
+    {
+      "brand": "AMD",
+      "cpu_id": 3859,
+      "model": "Ryzen 5 5600X",
+      "price_usd_cents": 12599,
+      "score": 21821
+    },
+    {
+      "brand": "AMD",
+      "cpu_id": 7471,
+      "model": "Ryzen 5 7500",
+      "price_usd_cents": 20699,
+      "score": 26882
+    },
+    {
+      "brand": "AMD",
+      "cpu_id": 5648,
+      "model": "Ryzen 5 7500F",
+      "price_usd_cents": 14999,
+      "score": 26487
+    },
+    {
+      "brand": "AMD",
+      "cpu_id": 7041,
+      "model": "Ryzen 5 7500X3D",
+      "price_usd_cents": 29999,
+      "score": 25051
+    },
+    {
+      "brand": "AMD",
+      "cpu_id": 5172,
+      "model": "Ryzen 5 7600",
+      "price_usd_cents": 23500,
+      "score": 26961
+    },
+    {
+      "brand": "AMD",
+      "cpu_id": 5033,
+      "model": "Ryzen 5 7600X",
+      "price_usd_cents": 15038,
+      "score": 28250
+    },
+    {
+      "brand": "AMD",
+      "cpu_id": 6249,
+      "model": "Ryzen 5 7600X3D",
+      "price_usd_cents": 29849,
+      "score": 25846
+    },
+    {
+      "brand": "AMD",
+      "cpu_id": 6056,
+      "model": "Ryzen 5 8400F",
+      "price_usd_cents": 11929,
+      "score": 24346
+    },
+    {
+      "brand": "AMD",
+      "cpu_id": 5841,
+      "model": "Ryzen 5 8500G",
+      "price_usd_cents": 16455,
+      "score": 21335
+    },
+    {
+      "brand": "AMD",
+      "cpu_id": 6199,
+      "model": "Ryzen 5 9600X",
+      "price_usd_cents": 17700,
+      "score": 29999
+    },
+    {
+      "brand": "AMD",
+      "cpu_id": 3240,
+      "model": "Ryzen 7 2700",
+      "price_usd_cents": 8834,
+      "score": 15572
+    },
+    {
+      "brand": "AMD",
+      "cpu_id": 3485,
+      "model": "Ryzen 7 3700X",
+      "price_usd_cents": 10512,
+      "score": 22371
+    },
+    {
+      "brand": "AMD",
+      "cpu_id": 4968,
+      "model": "Ryzen 7 5700",
+      "price_usd_cents": 20999,
+      "score": 24175
+    },
+    {
+      "brand": "AMD",
+      "cpu_id": 4323,
+      "model": "Ryzen 7 5700G",
+      "price_usd_cents": 19806,
+      "score": 24200
+    },
+    {
+      "brand": "AMD",
+      "cpu_id": 4814,
+      "model": "Ryzen 7 5700X",
+      "price_usd_cents": 15229,
+      "score": 26535
+    },
+    {
+      "brand": "AMD",
+      "cpu_id": 3869,
+      "model": "Ryzen 7 5800X",
+      "price_usd_cents": 16798,
+      "score": 27650
+    },
+    {
+      "brand": "AMD",
+      "cpu_id": 4823,
+      "model": "Ryzen 7 5800X3D",
+      "price_usd_cents": 32898,
+      "score": 28294
+    },
+    {
+      "brand": "AMD",
+      "cpu_id": 5169,
+      "model": "Ryzen 7 7700",
+      "price_usd_cents": 21165,
+      "score": 34307
+    },
+    {
+      "brand": "AMD",
+      "cpu_id": 5036,
+      "model": "Ryzen 7 7700X",
+      "price_usd_cents": 23900,
+      "score": 35460
+    },
+    {
+      "brand": "AMD",
+      "cpu_id": 7425,
+      "model": "Ryzen 7 7700X3D",
+      "price_usd_cents": 31400,
+      "score": 32797
+    },
+    {
+      "brand": "AMD",
+      "cpu_id": 5299,
+      "model": "Ryzen 7 7800X3D",
+      "price_usd_cents": 28499,
+      "score": 34283
+    },
+    {
+      "brand": "AMD",
+      "cpu_id": 6104,
+      "model": "Ryzen 7 8700F",
+      "price_usd_cents": 17736,
+      "score": 30821
+    },
+    {
+      "brand": "AMD",
+      "cpu_id": 5836,
+      "model": "Ryzen 7 8700G",
+      "price_usd_cents": 25500,
+      "score": 31463
+    },
+    {
+      "brand": "AMD",
+      "cpu_id": 6205,
+      "model": "Ryzen 7 9700X",
+      "price_usd_cents": 26900,
+      "score": 36908
+    },
+    {
+      "brand": "AMD",
+      "cpu_id": 6344,
+      "model": "Ryzen 7 9800X3D",
+      "price_usd_cents": 39900,
+      "score": 39915
+    },
+    {
+      "brand": "AMD",
+      "cpu_id": 7074,
+      "model": "Ryzen 7 9850X3D",
+      "price_usd_cents": 39559,
+      "score": 41339
+    },
+    {
+      "brand": "AMD",
+      "cpu_id": 3493,
+      "model": "Ryzen 9 3900X",
+      "price_usd_cents": 15383,
+      "score": 32462
+    },
+    {
+      "brand": "AMD",
+      "cpu_id": 3870,
+      "model": "Ryzen 9 5900X",
+      "price_usd_cents": 26213,
+      "score": 38880
+    },
+    {
+      "brand": "AMD",
+      "cpu_id": 6187,
+      "model": "Ryzen 9 5900XT",
+      "price_usd_cents": 28999,
+      "score": 43867
+    },
+    {
+      "brand": "AMD",
+      "cpu_id": 3862,
+      "model": "Ryzen 9 5950X",
+      "price_usd_cents": 39700,
+      "score": 45225
+    },
+    {
+      "brand": "AMD",
+      "cpu_id": 5167,
+      "model": "Ryzen 9 7900",
+      "price_usd_cents": 38000,
+      "score": 48006
+    },
+    {
+      "brand": "AMD",
+      "cpu_id": 5027,
+      "model": "Ryzen 9 7900X",
+      "price_usd_cents": 30000,
+      "score": 51203
+    },
+    {
+      "brand": "AMD",
+      "cpu_id": 5240,
+      "model": "Ryzen 9 7900X3D",
+      "price_usd_cents": 57303,
+      "score": 50178
+    },
+    {
+      "brand": "AMD",
+      "cpu_id": 5031,
+      "model": "Ryzen 9 7950X",
+      "price_usd_cents": 35359,
+      "score": 62109
+    },
+    {
+      "brand": "AMD",
+      "cpu_id": 5234,
+      "model": "Ryzen 9 7950X3D",
+      "price_usd_cents": 41172,
+      "score": 62305
+    },
+    {
+      "brand": "AMD",
+      "cpu_id": 6171,
+      "model": "Ryzen 9 9900X",
+      "price_usd_cents": 33199,
+      "score": 54273
+    },
+    {
+      "brand": "AMD",
+      "cpu_id": 6548,
+      "model": "Ryzen 9 9900X3D",
+      "price_usd_cents": 49999,
+      "score": 56031
+    },
+    {
+      "brand": "AMD",
+      "cpu_id": 6211,
+      "model": "Ryzen 9 9950X",
+      "price_usd_cents": 49900,
+      "score": 65678
+    },
+    {
+      "brand": "AMD",
+      "cpu_id": 6549,
+      "model": "Ryzen 9 9950X3D",
+      "price_usd_cents": 57900,
+      "score": 70129
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 650,
+      "model": "Celeron 420",
+      "price_usd_cents": 6995,
+      "score": 231
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 651,
+      "model": "Celeron 430",
+      "price_usd_cents": 5995,
+      "score": 299
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 652,
+      "model": "Celeron 440",
+      "price_usd_cents": 4495,
+      "score": 368
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 673,
+      "model": "Celeron E1200",
+      "price_usd_cents": 9895,
+      "score": 516
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 674,
+      "model": "Celeron E1400",
+      "price_usd_cents": 7995,
+      "score": 735
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 677,
+      "model": "Celeron E3300",
+      "price_usd_cents": 6194,
+      "score": 897
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 679,
+      "model": "Celeron E3500",
+      "price_usd_cents": 9500,
+      "score": 935
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 2064,
+      "model": "Celeron G1630",
+      "price_usd_cents": 10995,
+      "score": 1707
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 2129,
+      "model": "Celeron G1820",
+      "price_usd_cents": 8395,
+      "score": 1662
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 2706,
+      "model": "Celeron G3900",
+      "price_usd_cents": 3762,
+      "score": 2157
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 2957,
+      "model": "Celeron G3930",
+      "price_usd_cents": 2219,
+      "score": 2258
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 3353,
+      "model": "Celeron G3930T",
+      "price_usd_cents": 12804,
+      "score": 2023
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 682,
+      "model": "Celeron G460",
+      "price_usd_cents": 27174,
+      "score": 490
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 3275,
+      "model": "Celeron G4900",
+      "price_usd_cents": 5802,
+      "score": 2368
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 3305,
+      "model": "Celeron G4920",
+      "price_usd_cents": 11500,
+      "score": 2460
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 3557,
+      "model": "Celeron G4930",
+      "price_usd_cents": 2968,
+      "score": 2499
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 683,
+      "model": "Celeron G530",
+      "price_usd_cents": 3588,
+      "score": 1161
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 3848,
+      "model": "Celeron G5905",
+      "price_usd_cents": 4875,
+      "score": 2763
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 3887,
+      "model": "Celeron G5920",
+      "price_usd_cents": 5999,
+      "score": 2667
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 4709,
+      "model": "Celeron G6900",
+      "price_usd_cents": 9652,
+      "score": 4471
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 706,
+      "model": "Celeron M 1.00GHz",
+      "price_usd_cents": 9895,
+      "score": 149
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 3717,
+      "model": "Core i3-10100",
+      "price_usd_cents": 16196,
+      "score": 8472
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 3863,
+      "model": "Core i3-10100F",
+      "price_usd_cents": 7060,
+      "score": 8699
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 4259,
+      "model": "Core i3-10105",
+      "price_usd_cents": 12490,
+      "score": 8283
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 4175,
+      "model": "Core i3-10105F",
+      "price_usd_cents": 10896,
+      "score": 8861
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 3765,
+      "model": "Core i3-10300",
+      "price_usd_cents": 9881,
+      "score": 9295
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 3890,
+      "model": "Core i3-10320",
+      "price_usd_cents": 12999,
+      "score": 9982
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 4670,
+      "model": "Core i3-12100F",
+      "price_usd_cents": 8175,
+      "score": 13949
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 5156,
+      "model": "Core i3-13100F",
+      "price_usd_cents": 11500,
+      "score": 14642
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 5831,
+      "model": "Core i3-14100",
+      "price_usd_cents": 11999,
+      "score": 15102
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 6134,
+      "model": "Core i3-14100T",
+      "price_usd_cents": 13995,
+      "score": 13666
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 749,
+      "model": "Core i3-2100",
+      "price_usd_cents": 7410,
+      "score": 1865
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 752,
+      "model": "Core i3-2120",
+      "price_usd_cents": 10200,
+      "score": 1972
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 753,
+      "model": "Core i3-2120T",
+      "price_usd_cents": 16304,
+      "score": 1572
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 755,
+      "model": "Core i3-2130",
+      "price_usd_cents": 3262,
+      "score": 2064
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 1472,
+      "model": "Core i3-3220",
+      "price_usd_cents": 8910,
+      "score": 2279
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 1934,
+      "model": "Core i3-3245",
+      "price_usd_cents": 14400,
+      "score": 2419
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 2015,
+      "model": "Core i3-4130",
+      "price_usd_cents": 3966,
+      "score": 3332
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 2317,
+      "model": "Core i3-4160",
+      "price_usd_cents": 2171,
+      "score": 3474
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 2522,
+      "model": "Core i3-4170",
+      "price_usd_cents": 12010,
+      "score": 3582
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 2025,
+      "model": "Core i3-4330",
+      "price_usd_cents": 3744,
+      "score": 3448
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 2029,
+      "model": "Core i3-4340",
+      "price_usd_cents": 4072,
+      "score": 3510
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 2283,
+      "model": "Core i3-4350",
+      "price_usd_cents": 17000,
+      "score": 3619
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 738,
+      "model": "Core i3-540",
+      "price_usd_cents": 11995,
+      "score": 1566
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 739,
+      "model": "Core i3-550",
+      "price_usd_cents": 12995,
+      "score": 1630
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 2617,
+      "model": "Core i3-6100",
+      "price_usd_cents": 9783,
+      "score": 4085
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 2924,
+      "model": "Core i3-7100",
+      "price_usd_cents": 3647,
+      "score": 4312
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 2953,
+      "model": "Core i3-7100T",
+      "price_usd_cents": 3399,
+      "score": 3716
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 2923,
+      "model": "Core i3-7300",
+      "price_usd_cents": 3841,
+      "score": 4533
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 2941,
+      "model": "Core i3-7320",
+      "price_usd_cents": 6698,
+      "score": 4773
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 3103,
+      "model": "Core i3-8100",
+      "price_usd_cents": 3088,
+      "score": 6053
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 3304,
+      "model": "Core i3-8100T",
+      "price_usd_cents": 5500,
+      "score": 5253
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 3280,
+      "model": "Core i3-8300",
+      "price_usd_cents": 5409,
+      "score": 6356
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 3102,
+      "model": "Core i3-8350K",
+      "price_usd_cents": 5171,
+      "score": 6919
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 3479,
+      "model": "Core i3-9100",
+      "price_usd_cents": 19895,
+      "score": 6630
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 3461,
+      "model": "Core i3-9100F",
+      "price_usd_cents": 6857,
+      "score": 6702
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 3510,
+      "model": "Core i3-9300",
+      "price_usd_cents": 7846,
+      "score": 7037
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 3459,
+      "model": "Core i3-9350KF",
+      "price_usd_cents": 8940,
+      "score": 7481
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 3737,
+      "model": "Core i5-10400",
+      "price_usd_cents": 12349,
+      "score": 11952
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 3767,
+      "model": "Core i5-10400F",
+      "price_usd_cents": 21702,
+      "score": 12092
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 3749,
+      "model": "Core i5-10500",
+      "price_usd_cents": 14983,
+      "score": 12856
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 3735,
+      "model": "Core i5-10600K",
+      "price_usd_cents": 14500,
+      "score": 14228
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 4233,
+      "model": "Core i5-11400",
+      "price_usd_cents": 10938,
+      "score": 16600
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 4226,
+      "model": "Core i5-11400F",
+      "price_usd_cents": 12400,
+      "score": 16859
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 4238,
+      "model": "Core i5-11500",
+      "price_usd_cents": 17630,
+      "score": 17049
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 4236,
+      "model": "Core i5-11600K",
+      "price_usd_cents": 17127,
+      "score": 19474
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 4681,
+      "model": "Core i5-12400F",
+      "price_usd_cents": 14999,
+      "score": 19510
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 4903,
+      "model": "Core i5-12490F",
+      "price_usd_cents": 12999,
+      "score": 20305
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 4603,
+      "model": "Core i5-12600K",
+      "price_usd_cents": 24759,
+      "score": 27497
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 4625,
+      "model": "Core i5-12600KF",
+      "price_usd_cents": 15799,
+      "score": 27487
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 5166,
+      "model": "Core i5-13400F",
+      "price_usd_cents": 14190,
+      "score": 24871
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 5412,
+      "model": "Core i5-13490F",
+      "price_usd_cents": 14468,
+      "score": 26834
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 4993,
+      "model": "Core i5-13500",
+      "price_usd_cents": 28854,
+      "score": 30603
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 5239,
+      "model": "Core i5-13500T",
+      "price_usd_cents": 24279,
+      "score": 22415
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 5008,
+      "model": "Core i5-13600K",
+      "price_usd_cents": 31999,
+      "score": 37419
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 5868,
+      "model": "Core i5-14400",
+      "price_usd_cents": 16998,
+      "score": 24886
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 5837,
+      "model": "Core i5-14400F",
+      "price_usd_cents": 14999,
+      "score": 25368
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 6224,
+      "model": "Core i5-14490F",
+      "price_usd_cents": 15999,
+      "score": 26766
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 5835,
+      "model": "Core i5-14500",
+      "price_usd_cents": 26603,
+      "score": 30400
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 5720,
+      "model": "Core i5-14600K",
+      "price_usd_cents": 24499,
+      "score": 38301
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 5722,
+      "model": "Core i5-14600KF",
+      "price_usd_cents": 22307,
+      "score": 38183
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 793,
+      "model": "Core i5-2400",
+      "price_usd_cents": 18900,
+      "score": 3842
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 803,
+      "model": "Core i5-2500",
+      "price_usd_cents": 3885,
+      "score": 4090
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 804,
+      "model": "Core i5-2500K",
+      "price_usd_cents": 6900,
+      "score": 4144
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 813,
+      "model": "Core i5-2550K",
+      "price_usd_cents": 3724,
+      "score": 4317
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 1896,
+      "model": "Core i5-4570",
+      "price_usd_cents": 4859,
+      "score": 5225
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 2234,
+      "model": "Core i5-4590",
+      "price_usd_cents": 4044,
+      "score": 5378
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 2227,
+      "model": "Core i5-4590S",
+      "price_usd_cents": 4717,
+      "score": 5099
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 1933,
+      "model": "Core i5-4670",
+      "price_usd_cents": 5803,
+      "score": 5484
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 2236,
+      "model": "Core i5-4690",
+      "price_usd_cents": 11000,
+      "score": 5595
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 2578,
+      "model": "Core i5-6400",
+      "price_usd_cents": 4000,
+      "score": 5184
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 2599,
+      "model": "Core i5-6500",
+      "price_usd_cents": 3900,
+      "score": 5597
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 2594,
+      "model": "Core i5-6600",
+      "price_usd_cents": 3905,
+      "score": 6073
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 2570,
+      "model": "Core i5-6600K",
+      "price_usd_cents": 4695,
+      "score": 6311
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 2929,
+      "model": "Core i5-7400",
+      "price_usd_cents": 4187,
+      "score": 5485
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 2910,
+      "model": "Core i5-7500",
+      "price_usd_cents": 5932,
+      "score": 6047
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 2920,
+      "model": "Core i5-7600",
+      "price_usd_cents": 4709,
+      "score": 6592
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 2919,
+      "model": "Core i5-7600K",
+      "price_usd_cents": 6714,
+      "score": 6814
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 3097,
+      "model": "Core i5-8400",
+      "price_usd_cents": 6869,
+      "score": 9235
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 3223,
+      "model": "Core i5-8500",
+      "price_usd_cents": 7865,
+      "score": 9500
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 3231,
+      "model": "Core i5-8500T",
+      "price_usd_cents": 9900,
+      "score": 7722
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 3251,
+      "model": "Core i5-8600",
+      "price_usd_cents": 7499,
+      "score": 9993
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 3100,
+      "model": "Core i5-8600K",
+      "price_usd_cents": 7052,
+      "score": 10134
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 3414,
+      "model": "Core i5-9400",
+      "price_usd_cents": 8999,
+      "score": 9352
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 3397,
+      "model": "Core i5-9400F",
+      "price_usd_cents": 10262,
+      "score": 9462
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 3444,
+      "model": "Core i5-9500",
+      "price_usd_cents": 12227,
+      "score": 9839
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 3511,
+      "model": "Core i5-9500F",
+      "price_usd_cents": 11271,
+      "score": 9987
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 3554,
+      "model": "Core i5-9600",
+      "price_usd_cents": 19293,
+      "score": 10321
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 3337,
+      "model": "Core i5-9600K",
+      "price_usd_cents": 9932,
+      "score": 10655
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 3443,
+      "model": "Core i5-9600KF",
+      "price_usd_cents": 6149,
+      "score": 10632
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 3806,
+      "model": "Core i7-10700F",
+      "price_usd_cents": 33900,
+      "score": 16083
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 3733,
+      "model": "Core i7-10700K",
+      "price_usd_cents": 25371,
+      "score": 18472
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 3947,
+      "model": "Core i7-11700",
+      "price_usd_cents": 18082,
+      "score": 20559
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 3896,
+      "model": "Core i7-11700K",
+      "price_usd_cents": 28090,
+      "score": 24302
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 4669,
+      "model": "Core i7-12700",
+      "price_usd_cents": 29999,
+      "score": 29723
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 4692,
+      "model": "Core i7-12700F",
+      "price_usd_cents": 27851,
+      "score": 30127
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 4608,
+      "model": "Core i7-12700KF",
+      "price_usd_cents": 24999,
+      "score": 33861
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 4992,
+      "model": "Core i7-13700",
+      "price_usd_cents": 48305,
+      "score": 35807
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 5163,
+      "model": "Core i7-13700F",
+      "price_usd_cents": 25306,
+      "score": 37705
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 5060,
+      "model": "Core i7-13700K",
+      "price_usd_cents": 51949,
+      "score": 45563
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 5611,
+      "model": "Core i7-13790F",
+      "price_usd_cents": 42500,
+      "score": 40974
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 5852,
+      "model": "Core i7-14700",
+      "price_usd_cents": 34499,
+      "score": 40117
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 5834,
+      "model": "Core i7-14700F",
+      "price_usd_cents": 27156,
+      "score": 41245
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 5719,
+      "model": "Core i7-14700K",
+      "price_usd_cents": 26999,
+      "score": 51861
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 5723,
+      "model": "Core i7-14700KF",
+      "price_usd_cents": 27999,
+      "score": 51880
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 1,
+      "model": "Core i7-2600",
+      "price_usd_cents": 11600,
+      "score": 5315
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 868,
+      "model": "Core i7-2600K",
+      "price_usd_cents": 12212,
+      "score": 5479
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 869,
+      "model": "Core i7-2600S",
+      "price_usd_cents": 5593,
+      "score": 4631
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 881,
+      "model": "Core i7-2700K",
+      "price_usd_cents": 6401,
+      "score": 5689
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 896,
+      "model": "Core i7-3770",
+      "price_usd_cents": 5508,
+      "score": 6412
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 2,
+      "model": "Core i7-3770K",
+      "price_usd_cents": 7391,
+      "score": 6527
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 1907,
+      "model": "Core i7-4770",
+      "price_usd_cents": 10954,
+      "score": 7070
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 1919,
+      "model": "Core i7-4770K",
+      "price_usd_cents": 4741,
+      "score": 7152
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 1884,
+      "model": "Core i7-4770S",
+      "price_usd_cents": 13430,
+      "score": 6699
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 2226,
+      "model": "Core i7-4790",
+      "price_usd_cents": 11202,
+      "score": 7258
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 2275,
+      "model": "Core i7-4790K",
+      "price_usd_cents": 7414,
+      "score": 8060
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 2258,
+      "model": "Core i7-4790S",
+      "price_usd_cents": 4102,
+      "score": 6949
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 2598,
+      "model": "Core i7-6700",
+      "price_usd_cents": 6141,
+      "score": 8033
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 2565,
+      "model": "Core i7-6700K",
+      "price_usd_cents": 6604,
+      "score": 8936
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 2614,
+      "model": "Core i7-6700T",
+      "price_usd_cents": 12900,
+      "score": 6971
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 2905,
+      "model": "Core i7-7700",
+      "price_usd_cents": 7500,
+      "score": 8633
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 2874,
+      "model": "Core i7-7700K",
+      "price_usd_cents": 8904,
+      "score": 9634
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 3279,
+      "model": "Core i7-8086K",
+      "price_usd_cents": 11230,
+      "score": 14056
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 3099,
+      "model": "Core i7-8700",
+      "price_usd_cents": 6850,
+      "score": 12731
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 3098,
+      "model": "Core i7-8700K",
+      "price_usd_cents": 11033,
+      "score": 13554
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 846,
+      "model": "Core i7-875K",
+      "price_usd_cents": 17110,
+      "score": 3192
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 3477,
+      "model": "Core i7-9700",
+      "price_usd_cents": 11458,
+      "score": 13161
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 3465,
+      "model": "Core i7-9700F",
+      "price_usd_cents": 11400,
+      "score": 13134
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 3335,
+      "model": "Core i7-9700K",
+      "price_usd_cents": 10969,
+      "score": 14397
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 3428,
+      "model": "Core i7-9700KF",
+      "price_usd_cents": 14938,
+      "score": 14251
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 3824,
+      "model": "Core i9-10850K",
+      "price_usd_cents": 24047,
+      "score": 21851
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 3745,
+      "model": "Core i9-10900",
+      "price_usd_cents": 58200,
+      "score": 18993
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 3730,
+      "model": "Core i9-10900K",
+      "price_usd_cents": 44059,
+      "score": 22201
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 3754,
+      "model": "Core i9-10900KF",
+      "price_usd_cents": 30500,
+      "score": 22131
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 3904,
+      "model": "Core i9-11900K",
+      "price_usd_cents": 31957,
+      "score": 24884
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 4240,
+      "model": "Core i9-11900KF",
+      "price_usd_cents": 39900,
+      "score": 24505
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 4729,
+      "model": "Core i9-12900",
+      "price_usd_cents": 46754,
+      "score": 33566
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 4694,
+      "model": "Core i9-12900F",
+      "price_usd_cents": 49664,
+      "score": 35684
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 4597,
+      "model": "Core i9-12900K",
+      "price_usd_cents": 30999,
+      "score": 41085
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 4611,
+      "model": "Core i9-12900KF",
+      "price_usd_cents": 29700,
+      "score": 40407
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 4813,
+      "model": "Core i9-12900KS",
+      "price_usd_cents": 41041,
+      "score": 43331
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 5176,
+      "model": "Core i9-13900",
+      "price_usd_cents": 63922,
+      "score": 44405
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 5022,
+      "model": "Core i9-13900K",
+      "price_usd_cents": 62749,
+      "score": 57992
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 5160,
+      "model": "Core i9-13900KS",
+      "price_usd_cents": 47059,
+      "score": 60334
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 5886,
+      "model": "Core i9-14900",
+      "price_usd_cents": 55998,
+      "score": 44310
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 5833,
+      "model": "Core i9-14900F",
+      "price_usd_cents": 54400,
+      "score": 46409
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 5717,
+      "model": "Core i9-14900K",
+      "price_usd_cents": 38999,
+      "score": 58126
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 5684,
+      "model": "Core i9-14900KF",
+      "price_usd_cents": 40500,
+      "score": 58014
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 5957,
+      "model": "Core i9-14900KS",
+      "price_usd_cents": 43999,
+      "score": 59759
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 3487,
+      "model": "Core i9-9900",
+      "price_usd_cents": 32202,
+      "score": 16319
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 3334,
+      "model": "Core i9-9900K",
+      "price_usd_cents": 21729,
+      "score": 18011
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 3435,
+      "model": "Core i9-9900KF",
+      "price_usd_cents": 18341,
+      "score": 17995
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 6469,
+      "model": "Core Ultra 5 225",
+      "price_usd_cents": 15999,
+      "score": 30421
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 6457,
+      "model": "Core Ultra 5 225F",
+      "price_usd_cents": 12999,
+      "score": 30937
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 7036,
+      "model": "Core Ultra 5 230F",
+      "price_usd_cents": 15900,
+      "score": 32145
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 6526,
+      "model": "Core Ultra 5 235",
+      "price_usd_cents": 27897,
+      "score": 36584
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 6324,
+      "model": "Core Ultra 5 245K",
+      "price_usd_cents": 17799,
+      "score": 42955
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 6336,
+      "model": "Core Ultra 5 245KF",
+      "price_usd_cents": 15900,
+      "score": 43007
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 7221,
+      "model": "Core Ultra 5 250K Plus",
+      "price_usd_cents": 20299,
+      "score": 51628
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 7246,
+      "model": "Core Ultra 5 250KF Plus",
+      "price_usd_cents": 14999,
+      "score": 51012
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 6423,
+      "model": "Core Ultra 7 265",
+      "price_usd_cents": 36999,
+      "score": 48300
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 6326,
+      "model": "Core Ultra 7 265K",
+      "price_usd_cents": 30599,
+      "score": 58557
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 6338,
+      "model": "Core Ultra 7 265KF",
+      "price_usd_cents": 35200,
+      "score": 58413
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 7114,
+      "model": "Core Ultra 7 270K Plus",
+      "price_usd_cents": 28900,
+      "score": 68486
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 6443,
+      "model": "Core Ultra 9 285",
+      "price_usd_cents": 59363,
+      "score": 57929
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 6296,
+      "model": "Core Ultra 9 285K",
+      "price_usd_cents": 62999,
+      "score": 67231
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 5,
+      "model": "Core2 Duo E8500",
+      "price_usd_cents": 10995,
+      "score": 1306
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 9,
+      "model": "Core2 Quad Q8300",
+      "price_usd_cents": 12500,
+      "score": 1930
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 1045,
+      "model": "Core2 Quad Q9400",
+      "price_usd_cents": 20099,
+      "score": 2169
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 1049,
+      "model": "Core2 Quad Q9550",
+      "price_usd_cents": 32300,
+      "score": 2390
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 1137,
+      "model": "Pentium E2220",
+      "price_usd_cents": 6900,
+      "score": 847
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 1097,
+      "model": "Pentium E5200",
+      "price_usd_cents": 4500,
+      "score": 942
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 1098,
+      "model": "Pentium E5300",
+      "price_usd_cents": 7797,
+      "score": 949
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 1099,
+      "model": "Pentium E5400",
+      "price_usd_cents": 12701,
+      "score": 1027
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 1102,
+      "model": "Pentium E5800",
+      "price_usd_cents": 10019,
+      "score": 1208
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 1104,
+      "model": "Pentium E6500",
+      "price_usd_cents": 3354,
+      "score": 1138
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 1105,
+      "model": "Pentium E6600",
+      "price_usd_cents": 14995,
+      "score": 1166
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 1443,
+      "model": "Pentium G2120",
+      "price_usd_cents": 8195,
+      "score": 1882
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 2020,
+      "model": "Pentium G3220",
+      "price_usd_cents": 9425,
+      "score": 1903
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 2267,
+      "model": "Pentium G3258",
+      "price_usd_cents": 9999,
+      "score": 2080
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 2523,
+      "model": "Pentium G3260",
+      "price_usd_cents": 3560,
+      "score": 2088
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 2028,
+      "model": "Pentium G3420",
+      "price_usd_cents": 11725,
+      "score": 2048
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 2925,
+      "model": "Pentium G4560",
+      "price_usd_cents": 9087,
+      "score": 3518
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 2921,
+      "model": "Pentium G4600",
+      "price_usd_cents": 11687,
+      "score": 3623
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 2948,
+      "model": "Pentium G4620",
+      "price_usd_cents": 6900,
+      "score": 3758
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 1109,
+      "model": "Pentium G630",
+      "price_usd_cents": 8098,
+      "score": 1330
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 1111,
+      "model": "Pentium G640",
+      "price_usd_cents": 4225,
+      "score": 1361
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 1112,
+      "model": "Pentium G6950",
+      "price_usd_cents": 10417,
+      "score": 1278
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 1115,
+      "model": "Pentium G840",
+      "price_usd_cents": 10369,
+      "score": 1328
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 1116,
+      "model": "Pentium G850",
+      "price_usd_cents": 8678,
+      "score": 1497
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 3248,
+      "model": "Pentium Gold G5400",
+      "price_usd_cents": 4334,
+      "score": 3730
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 3329,
+      "model": "Pentium Gold G5400T",
+      "price_usd_cents": 8179,
+      "score": 3136
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 3471,
+      "model": "Pentium Gold G5420",
+      "price_usd_cents": 4393,
+      "score": 3748
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 3271,
+      "model": "Pentium Gold G5500",
+      "price_usd_cents": 12870,
+      "score": 3858
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 3805,
+      "model": "Pentium Gold G6400",
+      "price_usd_cents": 9942,
+      "score": 4055
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 4367,
+      "model": "Pentium Gold G6405",
+      "price_usd_cents": 12900,
+      "score": 3856
+    },
+    {
+      "brand": "Intel",
+      "cpu_id": 1120,
+      "model": "Pentium P6200",
+      "price_usd_cents": 2495,
+      "score": 939
+    }
+  ],
+  "row_count": 298,
+  "run": {
+    "file_sha256": {
+      "cpudata.py": "4e457682e05aa3025d4bd5a638a8fe1507ca49dcb8e3a0376015ce15fe13a00d",
+      "passmark.py": "e6de2f5c0a76343f452a432f683d5f85f1448ac35616333bda28746fc4d21e3a",
+      "snapshots.py": "c858fdb7e349f7e3a7a0afd0b9187840a292a3b1e675b75c9f538ebebe95225d",
+      "uv.lock": "5e42610c263677fa10132ae4562feb082d90bd5bacae940f871bd3e7e037868e",
+      "var_metric.py": "be56f73fa5b3f6372720387b234756c93afe42052bd71cd9fd0dde674c0b819c"
+    },
+    "git_dirty": false,
+    "git_sha": "06b11672a08ee5ae6a5affa9a9a9421e5da6db08",
+    "github_run_attempt": "1",
+    "github_run_id": "51594231718",
+    "python_version": "3.13.18"
+  },
+  "schema_version": 2,
+  "source": {
+    "content_sha256": "21af0ec426ef58040d9162460150352ca78402ac6a5cf725abbd3f777d08e344",
+    "url": "https://www.cpubenchmark.net/cpu-list/all"
+  },
+  "units": {
+    "price": "USD cents",
+    "score": "PassMark CPU Mark"
+  }
+}
