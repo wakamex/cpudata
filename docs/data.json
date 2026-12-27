@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "top10": [
     {
       "brand": "Intel",
       "model": "Core Ultra 5 250KF Plus",
-      "score": 51018,
+      "score": 51028,
       "price": 148.0,
-      "value": 344.7162162162162
+      "value": 344.7837837837838
     },
     {
       "brand": "Intel",
       "model": "Core Ultra 5 245KF",
-      "score": 43007,
+      "score": 43008,
       "price": 159.0,
-      "value": 270.4842767295597
+      "value": 270.49056603773585
     },
     {
       "brand": "Intel",
       "model": "Core Ultra 5 250K Plus",
       "score": 51631,
-      "price": 202.99,
-      "value": 254.35243115424404
+      "price": 198.55,
+      "value": 260.04029211785445
     },
     {
       "brand": "Intel",
@@ -28,13 +28,6 @@
       "score": 42956,
       "price": 177.99,
       "value": 241.33940108994886
-    },
-    {
-      "brand": "AMD",
-      "model": "Ryzen 9 3900X",
-      "score": 32461,
-      "price": 135.81,
-      "value": 239.0177453795744
     },
     {
       "brand": "Intel",
@@ -46,88 +39,91 @@
     {
       "brand": "Intel",
       "model": "Core Ultra 7 270K Plus",
-      "score": 68485,
+      "score": 68488,
       "price": 289.0,
-      "value": 236.97231833910035
-    },
-    {
-      "brand": "AMD",
-      "model": "Ryzen 5 3600X",
-      "score": 18108,
-      "price": 76.42,
-      "value": 236.95367704789322
+      "value": 236.98269896193773
     },
     {
       "brand": "AMD",
       "model": "Ryzen 7 3700X",
       "score": 22371,
-      "price": 103.64,
-      "value": 215.85295252798147
+      "price": 103.14,
+      "value": 216.89936009307738
     },
     {
       "brand": "AMD",
       "model": "Ryzen 5 8400F",
-      "score": 24346,
+      "score": 24345,
       "price": 120.35,
-      "value": 202.29331117573744
+      "value": 202.2850020772746
+    },
+    {
+      "brand": "Intel",
+      "model": "Core Ultra 5 230F",
+      "score": 32145,
+      "price": 159.0,
+      "value": 202.16981132075472
+    },
+    {
+      "brand": "AMD",
+      "model": "Ryzen 5 3600X",
+      "score": 18108,
+      "price": 90.62,
+      "value": 199.82343853453983
     }
   ],
   "brands": [
     {
       "brand": "AMD",
-      "count": 25,
-      "score": 31563.6,
-      "price": 183.5816,
-      "value": 179.83221565105774
+      "count": 23,
+      "score": 32325.0,
+      "price": 188.08,
+      "value": 177.372947746345
     },
     {
       "brand": "Intel",
-      "count": 26,
-      "score": 41528.61538461538,
-      "price": 228.0876923076923,
-      "value": 189.9268516574639
+      "count": 27,
+      "score": 42203.96296296296,
+      "price": 236.6911111111111,
+      "value": 188.13952823862616
     }
   ],
   "frontier": [
     {
-      "price": 45.04,
-      "score": 8705
+      "price": 88.34,
+      "score": 15572
     },
     {
-      "price": 76.42,
+      "price": 90.62,
       "score": 18108
     },
     {
       "price": 102.0,
-      "score": 19251
+      "score": 19252
     },
     {
-      "price": 103.64,
+      "price": 103.14,
       "score": 22371
     },
     {
       "price": 120.35,
-      "score": 24346
+      "score": 24345
     },
     {
       "price": 129.99,
       "score": 30930
     },
     {
-      "price": 135.81,
-      "score": 32461
-    },
-    {
       "price": 148.0,
-      "score": 51018
+      "score": 51028
     },
     {
-      "price": 202.99,
+      "price": 198.55,
       "score": 51631
     },
     {
       "price": 269.99,
-      "score": 51860
+      "score": 51857
     },
     {
       "price": 279.99,
@@ -135,46 +131,54 @@
     },
     {
       "price": 289.0,
-      "score": 68485
+      "score": 68488
     }
   ],
   "var": {
-    "AMD": 2667815.4511633823,
-    "Intel": 6413800.041298404
+    "AMD": 2434366.870814954,
+    "Intel": 6536489.601116978
   },
   "var_method": "two-cutoff-frontier-v7",
   "brand_frontiers": {
     "AMD": [
       {
-        "price": 45.04,
-        "score": 8705
+        "price": 88.34,
+        "score": 15572
       },
       {
-        "price": 76.42,
+        "price": 90.62,
         "score": 18108
       },
       {
         "price": 102.0,
-        "score": 19251
+        "score": 19252
       },
       {
-        "price": 103.64,
+        "price": 103.14,
         "score": 22371
       },
       {
         "price": 120.35,
-        "score": 24346
+        "score": 24345
       },
       {
-        "price": 135.81,
+        "price": 146.73,
+        "score": 27649
+      },
+      {
+        "price": 156.65,
+        "score": 28250
+      },
+      {
+        "price": 169.47,
         "score": 32461
       },
       {
         "price": 213.59,
-        "score": 34307
+        "score": 34306
       },
       {
-        "price": 231.78,
+        "price": 230.22,
         "score": 38880
       },
       {
@@ -186,7 +190,7 @@
         "score": 51203
       },
       {
-        "price": 335.99,
+        "price": 331.99,
         "score": 54273
       },
       {
@@ -205,15 +209,15 @@
       },
       {
         "price": 148.0,
-        "score": 51018
+        "score": 51028
       },
       {
-        "price": 202.99,
+        "price": 198.55,
         "score": 51631
       },
       {
         "price": 269.99,
-        "score": 51860
+        "score": 51857
       },
       {
         "price": 279.99,
@@ -221,24 +225,24 @@
       },
       {
         "price": 289.0,
-        "score": 68485
+        "score": 68488
       }
     ]
   },
   "frontier_extensions": {
-    "AMD": 459.3772063990763,
-    "Intel": 507.0487959634987
+    "AMD": 462.96483422357926,
+    "Intel": 511.0440319445964
   },
   "regression": {
-    "slope": 129.63696105934267,
-    "intercept": 2752.734982493337
+    "slope": 128.60031558507475,
+    "intercept": 2767.5762140558872
   },
   "snapshot": {
-    "path": "data/snapshots/2026/12/26/2026-12-26T12-35-04Z.json",
-    "sha256": "6863379d9fa21d4d08eabd938f707b26963212af3094f440a1e90718110c3651"
+    "path": "data/snapshots/2026/12/27/2026-12-27T12-47-03Z.json",
+    "sha256": "e3145cfc7aa202c784a6b1674b6de92526a2906345310d954bc26b1df6f66ed3"
   },
   "analysis": {
-    "captured_at": "2026-12-26T12:35:04.970491Z",
+    "captured_at": "2026-12-27T12:47:03.784192Z",
     "metric": "two-cutoff-frontier-v7",
     "var_brands": [
       "AMD",
@@ -258,10 +262,9 @@
       20,
       1500
     ],
-    "chips_in_stock": 303,
-    "regression_input_count": 51,
+    "chips_in_stock": 305,
+    "regression_input_count": 50,
     "regression_input_cpu_ids": [
-      3183,
       3240,
       3485,
       3493,
@@ -295,12 +298,12 @@
       5834,
       5837,
       5868,
+      5957,
       6056,
       6104,
       6171,
       6187,
       6199,
-      6205,
       6224,
       6324,
       6326,
@@ -1393,6 +1396,12 @@
       "date": "2026-12-26",
       "amd_var": 2667815.4511633823,
       "intel_var": 6413800.041298404,
+      "method": "two-cutoff-frontier-v7"
+    },
+    {
+      "date": "2026-12-27",
+      "amd_var": 2434366.870814954,
+      "intel_var": 6536489.601116978,
       "method": "two-cutoff-frontier-v7"
     }
   ]
