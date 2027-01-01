@@ -183,5 +183,6 @@
 {"date": "2026-12-28", "amd_var": 2601443.1365, "intel_var": 7061629.384809451, "method": "two-cutoff-frontier-v7"},
 {"date": "2026-12-29", "amd_var": 2390127.2742639175, "intel_var": 6913111.931780459, "method": "two-cutoff-frontier-v7"},
 {"date": "2026-12-30", "amd_var": 2630750.5854296293, "intel_var": 8129945.612046082, "method": "two-cutoff-frontier-v7"},
-{"date": "2026-12-31", "amd_var": 2477381.2323568226, "intel_var": 8398016.352711003, "method": "two-cutoff-frontier-v7"}
+{"date": "2026-12-31", "amd_var": 2477381.2323568226, "intel_var": 8398016.352711003, "method": "two-cutoff-frontier-v7"},
+{"date": "2027-01-01", "amd_var": 2456096.5714337844, "intel_var": 6870541.966760157, "method": "two-cutoff-frontier-v7"}
 ]
